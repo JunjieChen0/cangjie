@@ -1,0 +1,292 @@
+  0%|          | 0/84 [00:00<?, ?it/s]  1%|          | 1/84 [00:38<52:57, 38.29s/it]  2%|▏         | 2/84 [10:09<8:00:56, 351.91s/it]  4%|▎         | 3/84 [17:41<8:56:42, 397.56s/it]  5%|▍         | 4/84 [19:51<6:29:16, 291.95s/it]  6%|▌         | 5/84 [20:25<4:21:57, 198.95s/it]  7%|▋         | 6/84 [20:29<2:52:09, 132.43s/it]  8%|▊         | 7/84 [20:37<1:57:48, 91.80s/it]  10%|▉         | 8/84 [27:01<3:54:11, 184.89s/it] 11%|█         | 9/84 [28:39<3:17:15, 157.80s/it] 12%|█▏        | 10/84 [29:03<2:23:39, 116.48s/it] 13%|█▎        | 11/84 [31:08<2:24:44, 118.96s/it] 15%|█▌        | 13/84 [33:58<2:02:05, 103.18s/it] 17%|█▋        | 14/84 [54:55<7:36:53, 391.63s/it] 18%|█▊        | 15/84 [1:01:03<7:23:03, 385.27s/it] 19%|█▉        | 16/84 [1:03:15<5:58:28, 316.31s/it] 20%|██        | 17/84 [1:03:16<4:14:05, 227.54s/it] 21%|██▏       | 18/84 [1:05:04<3:32:55, 193.56s/it] 23%|██▎       | 19/84 [1:05:46<2:41:49, 149.38s/it] 24%|██▍       | 20/84 [1:08:09<2:37:29, 147.64s/it] 25%|██▌       | 21/84 [1:08:53<2:02:54, 117.06s/it]/usr/lib/python3.14/multiprocessing/resource_tracker.py:396: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown: {'/mp-vxfxljj0'}
+  warnings.warn(
+[resume] 已完成 21/84 题，跳过
+  0%|          | 0/63 [00:00<?, ?it/s]  2%|▏         | 1/63 [09:50<10:09:45, 590.08s/it]  3%|▎         | 2/63 [09:52<4:08:10, 244.11s/it]   5%|▍         | 3/63 [11:54<3:08:41, 188.69s/it]  6%|▋         | 4/63 [12:37<2:08:50, 131.02s/it]  8%|▊         | 5/63 [14:23<1:57:58, 122.04s/it] 10%|▉         | 6/63 [19:17<2:51:38, 180.68s/it] 11%|█         | 7/63 [19:21<1:54:33, 122.74s/it] 13%|█▎        | 8/63 [19:37<1:21:16, 88.67s/it]  14%|█▍        | 9/63 [19:38<55:11, 61.33s/it]   16%|█▌        | 10/63 [19:54<41:56, 47.48s/it] 17%|█▋        | 11/63 [19:55<28:43, 33.15s/it] 19%|█▉        | 12/63 [20:12<23:53, 28.12s/it] 21%|██        | 13/63 [20:12<16:22, 19.65s/it] 22%|██▏       | 14/63 [20:28<15:14, 18.67s/it] 24%|██▍       | 15/63 [20:29<10:31, 13.15s/it] 25%|██▌       | 16/63 [20:35<08:36, 10.99s/it] 27%|██▋       | 17/63 [20:45<08:21, 10.90s/it] 29%|██▊       | 18/63 [20:45<05:46,  7.70s/it] 30%|███       | 19/63 [20:51<05:12,  7.09s/it] 32%|███▏      | 20/63 [21:02<05:51,  8.17s/it] 33%|███▎      | 21/63 [21:03<04:11,  5.99s/it] 35%|███▍      | 22/63 [21:18<05:57,  8.71s/it] 37%|███▋      | 23/63 [21:20<04:24,  6.61s/it] 38%|███▊      | 24/63 [21:34<05:49,  8.97s/it] 40%|███▉      | 25/63 [21:36<04:23,  6.93s/it] 41%|████▏     | 26/63 [21:51<05:39,  9.16s/it] 43%|████▎     | 27/63 [21:53<04:15,  7.10s/it] 44%|████▍     | 28/63 [22:07<05:26,  9.34s/it] 46%|████▌     | 29/63 [22:09<03:54,  6.88s/it] 48%|████▊     | 30/63 [22:11<03:00,  5.47s/it] 49%|████▉     | 31/63 [22:25<04:17,  8.06s/it] 51%|█████     | 32/63 [22:28<03:24,  6.59s/it] 52%|█████▏    | 33/63 [22:30<02:33,  5.13s/it]/usr/lib/python3.14/multiprocessing/resource_tracker.py:396: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown: {'/mp-d83kvutr'}
+  warnings.warn(
+[resume] 已完成 28/84 题，跳过
+  0%|          | 0/56 [00:00<?, ?it/s]  2%|▏         | 1/56 [01:08<1:02:25, 68.10s/it]  4%|▎         | 2/56 [24:44<12:55:05, 861.20s/it]  5%|▌         | 3/56 [26:15<7:30:01, 509.46s/it]   7%|▋         | 4/56 [35:58<7:46:35, 538.37s/it]  9%|▉         | 5/56 [48:21<8:40:19, 612.15s/it] 11%|█         | 6/56 [49:42<5:59:45, 431.72s/it] 12%|█▎        | 7/56 [50:28<4:09:35, 305.62s/it] 14%|█▍        | 8/56 [54:03<3:41:23, 276.75s/it] 16%|█▌        | 9/56 [54:30<2:35:34, 198.60s/it] 18%|█▊        | 10/56 [1:03:57<3:59:30, 312.40s/it] 20%|█▉        | 11/56 [1:11:45<4:29:55, 359.90s/it] 21%|██▏       | 12/56 [1:13:29<3:26:53, 282.11s/it] 23%|██▎       | 13/56 [1:15:44<2:50:12, 237.50s/it] 25%|██▌       | 14/56 [1:15:48<1:56:59, 167.12s/it] 27%|██▋       | 15/56 [1:16:40<1:30:28, 132.41s/it] 29%|██▊       | 16/56 [1:16:57<1:05:02, 97.57s/it]  30%|███       | 17/56 [1:17:09<46:49, 72.04s/it]   32%|███▏      | 18/56 [1:17:13<32:31, 51.37s/it] 34%|███▍      | 19/56 [1:17:26<24:39, 39.99s/it] 36%|███▌      | 20/56 [1:17:27<16:52, 28.13s/it] 38%|███▊      | 21/56 [1:17:29<11:51, 20.34s/it] 39%|███▉      | 22/56 [1:17:43<10:31, 18.58s/it] 43%|████▎     | 24/56 [1:17:46<05:39, 10.61s/it] 45%|████▍     | 25/56 [1:18:00<05:53, 11.40s/it] 46%|████▋     | 26/56 [1:18:00<04:15,  8.52s/it] 48%|████▊     | 27/56 [1:18:02<03:18,  6.83s/it] 50%|█████     | 28/56 [1:18:04<02:30,  5.37s/it] 52%|█████▏    | 29/56 [1:18:16<03:15,  7.24s/it] 54%|█████▎    | 30/56 [1:18:16<02:17,  5.29s/it] 55%|█████▌    | 31/56 [1:18:20<02:00,  4.82s/it] 57%|█████▋    | 32/56 [1:18:36<03:11,  7.97s/it] 59%|█████▉    | 33/56 [1:18:37<02:21,  6.15s/it] 61%|██████    | 34/56 [1:18:38<01:36,  4.38s/it] 62%|██████▎   | 35/56 [1:18:52<02:37,  7.49s/it] 64%|██████▍   | 36/56 [1:18:57<02:10,  6.51s/it] 66%|██████▌   | 37/56 [1:18:57<01:30,  4.77s/it] 68%|██████▊   | 38/56 [1:18:58<01:04,  3.56s/it] 70%|██████▉   | 39/56 [1:19:14<02:02,  7.20s/it] 71%|███████▏  | 40/56 [1:19:17<01:37,  6.09s/it] 73%|███████▎  | 41/56 [1:19:18<01:05,  4.34s/it] 75%|███████▌  | 42/56 [1:19:32<01:42,  7.33s/it] 77%|███████▋  | 43/56 [1:19:36<01:23,  6.40s/it] 79%|███████▊  | 44/56 [1:19:39<01:05,  5.44s/it] 80%|████████  | 45/56 [1:19:48<01:10,  6.45s/it] 82%|████████▏ | 46/56 [1:19:53<01:00,  6.08s/it] 84%|████████▍ | 47/56 [1:19:56<00:45,  5.03s/it] 86%|████████▌ | 48/56 [1:20:04<00:48,  6.09s/it] 88%|████████▊ | 49/56 [1:20:11<00:43,  6.18s/it] 89%|████████▉ | 50/56 [1:20:12<00:28,  4.70s/it] 91%|█████████ | 51/56 [1:20:21<00:30,  6.03s/it] 93%|█████████▎| 52/56 [1:20:30<00:26,  6.72s/it] 95%|█████████▍| 53/56 [1:20:32<00:16,  5.38s/it] 96%|█████████▋| 54/56 [1:20:38<00:11,  5.53s/it] 98%|█████████▊| 55/56 [1:20:46<00:06,  6.30s/it]100%|██████████| 56/56 [1:20:57<00:00,  7.82s/it]100%|██████████| 56/56 [1:20:57<00:00, 86.74s/it]
+[llm] APITimeoutError: Request timed out.; retry in 1s
+[llm] APITimeoutError: Request timed out.; retry in 1s
+[llm] RateLimitError: Error code: 429 - You have exceeded the 5-hour usage quota. It will reset at 2026-11-28 15:12:26 +0800 CST. We recommend upgrading your plan for more quota, or waiting for the reset. Request id: 0217958365152284f170dda172df2cc79a65077ac74d404241279; retry in 1s
+[llm] RateLimitError: Error code: 429 - You have exceeded the 5-hour usage quota. It will reset at 2026-11-28 15:12:26 +0800 CST. We recommend upgrading your plan for more quota, or waiting for the reset. Request id: 0217958365163694f170dda172df2cc79a65077ac74d404acb927; retry in 2s
+[llm] RateLimitError: Error code: 429 - You have exceeded the 5-hour usage quota. It will reset at 2026-11-28 15:12:26 +0800 CST. We recommend upgrading your plan for more quota, or waiting for the reset. Request id: 0217958365185244f170dda172df2cc79a65077ac74d4046c0a01; retry in 4s
+[llm] RateLimitError: Error code: 429 - You have exceeded the 5-hour usage quota. It will reset at 2026-11-28 15:12:26 +0800 CST. We recommend upgrading your plan for more quota, or waiting for the reset. Request id: 0217958365196874f170dda172df2cc79a65077ac74d404658623; retry in 1s
+[llm] RateLimitError: Error code: 429 - You have exceeded the 5-hour usage quota. It will reset at 2026-11-28 15:12:26 +0800 CST. We recommend upgrading your plan for more quota, or waiting for the reset. Request id: 0217958365208234f170dda172df2cc79a65077ac74d404132d21; retry in 2s
+[llm] RateLimitError: Error code: 429 - You have exceeded the 5-hour usage quota. It will reset at 2026-11-28 15:12:26 +0800 CST. We recommend upgrading your plan for more quota, or waiting for the reset. Request id: 0217958365226674f170dda172df2cc79a65077ac74d4041d22e2; retry in 8s
+[llm] RateLimitError: Error code: 429 - You have exceeded the 5-hour usage quota. It will reset at 2026-11-28 15:12:26 +0800 CST. We recommend upgrading your plan for more quota, or waiting for the reset. Request id: 0217958365230304f170dda172df2cc79a65077ac74d40463cbad; retry in 4s
+[llm] RateLimitError: Error code: 429 - You have exceeded the 5-hour usage quota. It will reset at 2026-11-28 15:12:26 +0800 CST. We recommend upgrading your plan for more quota, or waiting for the reset. Request id: 0217958365271734f170dda172df2cc79a65077ac74d40467259d; retry in 8s
+[llm] RateLimitError: Error code: 429 - You have exceeded the 5-hour usage quota. It will reset at 2026-11-28 15:12:26 +0800 CST. We recommend upgrading your plan for more quota, or waiting for the reset. Request id: 0217958365315034f170dda172df2cc79a65077ac74d404d0eec9; retry in 1s
+[llm] RateLimitError: Error code: 429 - You have exceeded the 5-hour usage quota. It will reset at 2026-11-28 15:12:26 +0800 CST. We recommend upgrading your plan for more quota, or waiting for the reset. Request id: 0217958365326044f170dda172df2cc79a65077ac74d4049c300d; retry in 2s
+[llm] RateLimitError: Error code: 429 - You have exceeded the 5-hour usage quota. It will reset at 2026-11-28 15:12:26 +0800 CST. We recommend upgrading your plan for more quota, or waiting for the reset. Request id: 0217958365347124f170dda172df2cc79a65077ac74d40436e6ee; retry in 4s
+[llm] RateLimitError: Error code: 429 - You have exceeded the 5-hour usage quota. It will reset at 2026-11-28 15:12:26 +0800 CST. We recommend upgrading your plan for more quota, or waiting for the reset. Request id: 0217958365358704f170dda172df2cc79a65077ac74d404f5797d; retry in 1s
+[llm] RateLimitError: Error code: 429 - You have exceeded the 5-hour usage quota. It will reset at 2026-11-28 15:12:26 +0800 CST. We recommend upgrading your plan for more quota, or waiting for the reset. Request id: 021795836538835af71e85a49ed90f7564e7e8026279fe7897613; retry in 8s
+[llm] RateLimitError: Error code: 429 - You have exceeded the 5-hour usage quota. It will reset at 2026-11-28 15:12:26 +0800 CST. We recommend upgrading your plan for more quota, or waiting for the reset. Request id: 0217958365718444f170dda172df2cc79a65077ac74d404f4cc53; retry in 1s
+[llm] RateLimitError: Error code: 429 - You have exceeded the 5-hour usage quota. It will reset at 2026-11-28 15:12:26 +0800 CST. We recommend upgrading your plan for more quota, or waiting for the reset. Request id: 0217958365729324f170dda172df2cc79a65077ac74d404fef882; retry in 2s
+[llm] RateLimitError: Error code: 429 - You have exceeded the 5-hour usage quota. It will reset at 2026-11-28 15:12:26 +0800 CST. We recommend upgrading your plan for more quota, or waiting for the reset. Request id: 0217958365750364f170dda172df2cc79a65077ac74d4049923c5; retry in 4s
+[llm] RateLimitError: Error code: 429 - You have exceeded the 5-hour usage quota. It will reset at 2026-11-28 15:12:26 +0800 CST. We recommend upgrading your plan for more quota, or waiting for the reset. Request id: 0217958365791814f170dda172df2cc79a65077ac74d40496482c; retry in 8s
+[llm] RateLimitError: Error code: 429 - You have exceeded the 5-hour usage quota. It will reset at 2026-11-28 15:12:26 +0800 CST. We recommend upgrading your plan for more quota, or waiting for the reset. Request id: 02179583658849320c19fad7de95dc34d140d8afb6e0840af2a48; retry in 1s
+[llm] RateLimitError: Error code: 429 - You have exceeded the 5-hour usage quota. It will reset at 2026-11-28 15:12:26 +0800 CST. We recommend upgrading your plan for more quota, or waiting for the reset. Request id: 02179583658960220c19fad7de95dc34d140d8afb6e0840c5319d; retry in 2s
+[llm] RateLimitError: Error code: 429 - You have exceeded the 5-hour usage quota. It will reset at 2026-11-28 15:12:26 +0800 CST. We recommend upgrading your plan for more quota, or waiting for the reset. Request id: 02179583659171920c19fad7de95dc34d140d8afb6e0840c6e575; retry in 4s
+[llm] RateLimitError: Error code: 429 - You have exceeded the 5-hour usage quota. It will reset at 2026-11-28 15:12:26 +0800 CST. We recommend upgrading your plan for more quota, or waiting for the reset. Request id: 02179583659584720c19fad7de95dc34d140d8afb6e0840b082a4; retry in 8s
+[llm] RateLimitError: Error code: 429 - You have exceeded the 5-hour usage quota. It will reset at 2026-11-28 15:12:26 +0800 CST. We recommend upgrading your plan for more quota, or waiting for the reset. Request id: 02179583660103616e38debc86f845189b93b52559f1b7892b6a5; retry in 1s
+[llm] RateLimitError: Error code: 429 - You have exceeded the 5-hour usage quota. It will reset at 2026-11-28 15:12:26 +0800 CST. We recommend upgrading your plan for more quota, or waiting for the reset. Request id: 02179583660214716e38debc86f845189b93b52559f1b78997a62; retry in 2s
+[llm] RateLimitError: Error code: 429 - You have exceeded the 5-hour usage quota. It will reset at 2026-11-28 15:12:26 +0800 CST. We recommend upgrading your plan for more quota, or waiting for the reset. Request id: 02179583660440016e38debc86f845189b93b52559f1b7889142f; retry in 4s
+[llm] RateLimitError: Error code: 429 - You have exceeded the 5-hour usage quota. It will reset at 2026-11-28 15:12:26 +0800 CST. We recommend upgrading your plan for more quota, or waiting for the reset. Request id: 02179583660452816e38debc86f845189b93b52559f1b78b0ef30; retry in 1s
+[llm] RateLimitError: Error code: 429 - You have exceeded the 5-hour usage quota. It will reset at 2026-11-28 15:12:26 +0800 CST. We recommend upgrading your plan for more quota, or waiting for the reset. Request id: 02179583660562016e38debc86f845189b93b52559f1b78d0e2ef; retry in 2s
+[llm] RateLimitError: Error code: 429 - You have exceeded the 5-hour usage quota. It will reset at 2026-11-28 15:12:26 +0800 CST. We recommend upgrading your plan for more quota, or waiting for the reset. Request id: 02179583660770916e38debc86f845189b93b52559f1b78ac3026; retry in 4s
+[llm] RateLimitError: Error code: 429 - You have exceeded the 5-hour usage quota. It will reset at 2026-11-28 15:12:26 +0800 CST. We recommend upgrading your plan for more quota, or waiting for the reset. Request id: 02179583660851716e38debc86f845189b93b52559f1b783b5ff7; retry in 8s
+[llm] RateLimitError: Error code: 429 - You have exceeded the 5-hour usage quota. It will reset at 2026-11-28 15:12:26 +0800 CST. We recommend upgrading your plan for more quota, or waiting for the reset. Request id: 02179583661179216e38debc86f845189b93b52559f1b78e1238c; retry in 8s
+[llm] RateLimitError: Error code: 429 - You have exceeded the 5-hour usage quota. It will reset at 2026-11-28 15:12:26 +0800 CST. We recommend upgrading your plan for more quota, or waiting for the reset. Request id: 02179583661798016e38debc86f845189b93b52559f1b789aec86; retry in 1s
+[llm] RateLimitError: Error code: 429 - You have exceeded the 5-hour usage quota. It will reset at 2026-11-28 15:12:26 +0800 CST. We recommend upgrading your plan for more quota, or waiting for the reset. Request id: 02179583661825616e38debc86f845189b93b52559f1b78c1b2a3; retry in 1s
+[llm] RateLimitError: Error code: 429 - You have exceeded the 5-hour usage quota. It will reset at 2026-11-28 15:12:26 +0800 CST. We recommend upgrading your plan for more quota, or waiting for the reset. Request id: 02179583661906816e38debc86f845189b93b52559f1b78601ceb; retry in 2s
+[llm] RateLimitError: Error code: 429 - You have exceeded the 5-hour usage quota. It will reset at 2026-11-28 15:12:26 +0800 CST. We recommend upgrading your plan for more quota, or waiting for the reset. Request id: 02179583661939116e38debc86f845189b93b52559f1b78d4dafd; retry in 2s
+[llm] RateLimitError: Error code: 429 - You have exceeded the 5-hour usage quota. It will reset at 2026-11-28 15:12:26 +0800 CST. We recommend upgrading your plan for more quota, or waiting for the reset. Request id: 02179583662056916e38debc86f845189b93b52559f1b784ff593; retry in 1s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 02179583662117416e38debc86f845189b93b52559f1b78f8b698; retry in 4s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 02179583662150616e38debc86f845189b93b52559f1b789d7988; retry in 4s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 02179583662167616e38debc86f845189b93b52559f1b78646530; retry in 2s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 02179583662382416e38debc86f845189b93b52559f1b787de659; retry in 4s
+[llm] RateLimitError: Error code: 429 - You have exceeded the 5-hour usage quota. It will reset at 2026-11-28 15:12:26 +0800 CST. We recommend upgrading your plan for more quota, or waiting for the reset. Request id: 02179583662525116e38debc86f845189b93b52559f1b7873f45c; retry in 8s
+[llm] RateLimitError: Error code: 429 - You have exceeded the 5-hour usage quota. It will reset at 2026-11-28 15:12:26 +0800 CST. We recommend upgrading your plan for more quota, or waiting for the reset. Request id: 02179583662562616e38debc86f845189b93b52559f1b78ae9092; retry in 8s
+[llm] RateLimitError: Error code: 429 - You have exceeded the 5-hour usage quota. It will reset at 2026-11-28 15:12:26 +0800 CST. We recommend upgrading your plan for more quota, or waiting for the reset. Request id: 02179583662795216e38debc86f845189b93b52559f1b787b1191; retry in 8s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 0217958366350084a18dd3860b887d86b9a7f28a91109c3172f2a; retry in 1s
+[llm] RateLimitError: Error code: 429 - You have exceeded the 5-hour usage quota. It will reset at 2026-11-28 15:12:26 +0800 CST. We recommend upgrading your plan for more quota, or waiting for the reset. Request id: 0217958366351504a18dd3860b887d86b9a7f28a91109c32bc37c; retry in 1s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 021795836636144816811b617e2b5631e8927bae226874c4a9877; retry in 2s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 0217958366362384a18dd3860b887d86b9a7f28a91109c33fa57c; retry in 2s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 0217958366376764a18dd3860b887d86b9a7f28a91109c378ea6d; retry in 1s
+[llm] RateLimitError: Error code: 429 - You have exceeded the 5-hour usage quota. It will reset at 2026-11-28 15:12:26 +0800 CST. We recommend upgrading your plan for more quota, or waiting for the reset. Request id: 0217958366382534a18dd3860b887d86b9a7f28a91109c3b3c966; retry in 4s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 021795836638315816811b617e2b5631e8927bae226874c2ed83e; retry in 4s
+[llm] RateLimitError: Error code: 429 - You have exceeded the 5-hour usage quota. It will reset at 2026-11-28 15:12:26 +0800 CST. We recommend upgrading your plan for more quota, or waiting for the reset. Request id: 0217958366387764a18dd3860b887d86b9a7f28a91109c3cbde59; retry in 2s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 0217958366409574a18dd3860b887d86b9a7f28a91109c3784001; retry in 4s
+[llm] RateLimitError: Error code: 429 - You have exceeded the 5-hour usage quota. It will reset at 2026-11-28 15:12:26 +0800 CST. We recommend upgrading your plan for more quota, or waiting for the reset. Request id: 0217958366423714a18dd3860b887d86b9a7f28a91109c340e2a5; retry in 8s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 021795836642388816811b617e2b5631e8927bae226874c2de10a; retry in 8s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 0217958366450544a18dd3860b887d86b9a7f28a91109c336d626; retry in 8s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 02179583665152716a297e698c513f628e682a266b13609f6f95d; retry in 1s
+[llm] RateLimitError: Error code: 429 - You have exceeded the 5-hour usage quota. It will reset at 2026-11-28 15:12:26 +0800 CST. We recommend upgrading your plan for more quota, or waiting for the reset. Request id: 02179583665202116a297e698c513f628e682a266b13609653134; retry in 1s
+[llm] RateLimitError: Error code: 429 - You have exceeded the 5-hour usage quota. It will reset at 2026-11-28 15:12:26 +0800 CST. We recommend upgrading your plan for more quota, or waiting for the reset. Request id: 02179583665260216a297e698c513f628e682a266b1360947d39b; retry in 2s
+[llm] RateLimitError: Error code: 429 - You have exceeded the 5-hour usage quota. It will reset at 2026-11-28 15:12:26 +0800 CST. We recommend upgrading your plan for more quota, or waiting for the reset. Request id: 02179583665310816a297e698c513f628e682a266b13609c637d5; retry in 2s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 02179583665423716a297e698c513f628e682a266b136097c6f0f; retry in 1s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 02179583665469516a297e698c513f628e682a266b13609cacd62; retry in 4s
+[llm] RateLimitError: Error code: 429 - You have exceeded the 5-hour usage quota. It will reset at 2026-11-28 15:12:26 +0800 CST. We recommend upgrading your plan for more quota, or waiting for the reset. Request id: 02179583665519416a297e698c513f628e682a266b13609951fbb; retry in 4s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 02179583665533716a297e698c513f628e682a266b13609744718; retry in 2s
+[llm] RateLimitError: Error code: 429 - You have exceeded the 5-hour usage quota. It will reset at 2026-11-28 15:12:26 +0800 CST. We recommend upgrading your plan for more quota, or waiting for the reset. Request id: 02179583665743416a297e698c513f628e682a266b136098cd526; retry in 4s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 02179583665877116a297e698c513f628e682a266b1360979ec32; retry in 8s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 02179583665929116a297e698c513f628e682a266b136099bc66e; retry in 8s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 02179583666154316a297e698c513f628e682a266b13609c0dc34; retry in 8s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 021795836667708f9405f279a0f30d2c73a697bf053f75a7549a3; retry in 1s
+[llm] RateLimitError: Error code: 429 - You have exceeded the 5-hour usage quota. It will reset at 2026-11-28 15:12:26 +0800 CST. We recommend upgrading your plan for more quota, or waiting for the reset. Request id: 021795836668231f9405f279a0f30d2c73a697bf053f75a51dcab; retry in 1s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 021795836668820f9405f279a0f30d2c73a697bf053f75a6ec2b6; retry in 2s
+[llm] RateLimitError: Error code: 429 - You have exceeded the 5-hour usage quota. It will reset at 2026-11-28 15:12:26 +0800 CST. We recommend upgrading your plan for more quota, or waiting for the reset. Request id: 021795836669346f9405f279a0f30d2c73a697bf053f75a6d7823; retry in 2s
+[llm] RateLimitError: Error code: 429 - You have exceeded the 5-hour usage quota. It will reset at 2026-11-28 15:12:26 +0800 CST. We recommend upgrading your plan for more quota, or waiting for the reset. Request id: 021795836670925f9405f279a0f30d2c73a697bf053f75a56f1f4; retry in 4s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 021795836671467f9405f279a0f30d2c73a697bf053f75af55579; retry in 4s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 021795836671987f9405f279a0f30d2c73a697bf053f75afb7503; retry in 1s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 021795836673081f9405f279a0f30d2c73a697bf053f75ae02ea3; retry in 2s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 021795836675041f9405f279a0f30d2c73a697bf053f75ad45214; retry in 8s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 021795836675177f9405f279a0f30d2c73a697bf053f75ab175e2; retry in 4s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 021795836675568f9405f279a0f30d2c73a697bf053f75aff43b5; retry in 8s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 021795836679275f9405f279a0f30d2c73a697bf053f75a86de15; retry in 8s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 02179583668744116a297e698c513f628e682a266b13609f1726a; retry in 1s
+[llm] RateLimitError: Error code: 429 - You have exceeded the 5-hour usage quota. It will reset at 2026-11-28 15:12:26 +0800 CST. We recommend upgrading your plan for more quota, or waiting for the reset. Request id: 021795836688517f9405f279a0f30d2c73a697bf053f75a620c4f; retry in 2s
+[llm] RateLimitError: Error code: 429 - You have exceeded the 5-hour usage quota. It will reset at 2026-11-28 15:12:26 +0800 CST. We recommend upgrading your plan for more quota, or waiting for the reset. Request id: 021795836689292f9405f279a0f30d2c73a697bf053f75a35b2ae; retry in 1s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 02179583668933616a297e698c513f628e682a266b1360939c533; retry in 1s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 021795836690407f9405f279a0f30d2c73a697bf053f75ab39e4e; retry in 2s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 02179583669043616a297e698c513f628e682a266b13609fe7d37; retry in 2s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 021795836690617f9405f279a0f30d2c73a697bf053f75aff5f69; retry in 4s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 021795836692506f9405f279a0f30d2c73a697bf053f75a8207f9; retry in 4s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 02179583669253316a297e698c513f628e682a266b1360955ebde; retry in 4s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 021795836694719f9405f279a0f30d2c73a697bf053f75a1ad616; retry in 8s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 021795836696606f9405f279a0f30d2c73a697bf053f75a5c69e4; retry in 8s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 02179583669663416a297e698c513f628e682a266b136096ed74c; retry in 8s
+[llm] RateLimitError: Error code: 429 - You have exceeded the 5-hour usage quota. It will reset at 2026-11-28 15:12:26 +0800 CST. We recommend upgrading your plan for more quota, or waiting for the reset. Request id: 02179583670415020c19fad7de95dc34d140d8afb6e08406363fa; retry in 1s
+[llm] RateLimitError: Error code: 429 - You have exceeded the 5-hour usage quota. It will reset at 2026-11-28 15:12:26 +0800 CST. We recommend upgrading your plan for more quota, or waiting for the reset. Request id: 021795836705303276b7ea097d56db2840fe05b4d1a7291f385bd; retry in 2s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 021795836707456276b7ea097d56db2840fe05b4d1a72916b4f6f; retry in 4s
+[llm] RateLimitError: Error code: 429 - You have exceeded the 5-hour usage quota. It will reset at 2026-11-28 15:12:26 +0800 CST. We recommend upgrading your plan for more quota, or waiting for the reset. Request id: 021795836708472276b7ea097d56db2840fe05b4d1a7291b80483; retry in 1s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 021795836709213276b7ea097d56db2840fe05b4d1a7291b4cc8a; retry in 1s
+[llm] RateLimitError: Error code: 429 - You have exceeded the 5-hour usage quota. It will reset at 2026-11-28 15:12:26 +0800 CST. We recommend upgrading your plan for more quota, or waiting for the reset. Request id: 021795836709589276b7ea097d56db2840fe05b4d1a7291e83b48; retry in 2s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 02179583670968420c19fad7de95dc34d140d8afb6e0840636f48; retry in 1s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 021795836710345276b7ea097d56db2840fe05b4d1a72912dce19; retry in 2s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 021795836710831276b7ea097d56db2840fe05b4d1a72916692dc; retry in 2s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 021795836711575276b7ea097d56db2840fe05b4d1a72915c7249; retry in 8s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 02179583671169620c19fad7de95dc34d140d8afb6e0840702e5d; retry in 4s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 021795836712446276b7ea097d56db2840fe05b4d1a72918a4f67; retry in 4s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 021795836712985276b7ea097d56db2840fe05b4d1a72917f1294; retry in 4s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 021795836715806276b7ea097d56db2840fe05b4d1a7291c4ebd8; retry in 8s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 021795836716539276b7ea097d56db2840fe05b4d1a7291468a00; retry in 8s
+[llm] RateLimitError: Error code: 429 - You have exceeded the 5-hour usage quota. It will reset at 2026-11-28 15:12:26 +0800 CST. We recommend upgrading your plan for more quota, or waiting for the reset. Request id: 021795836717128276b7ea097d56db2840fe05b4d1a7291c5ca1c; retry in 8s
+[llm] RateLimitError: Error code: 429 - You have exceeded the 5-hour usage quota. It will reset at 2026-11-28 15:12:26 +0800 CST. We recommend upgrading your plan for more quota, or waiting for the reset. Request id: 021795836720760276b7ea097d56db2840fe05b4d1a729139713e; retry in 1s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 021795836721877276b7ea097d56db2840fe05b4d1a7291b594d5; retry in 2s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 021795836725624276b7ea097d56db2840fe05b4d1a7291431788; retry in 1s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 021795836726730276b7ea097d56db2840fe05b4d1a7291c08fc9; retry in 2s
+[llm] RateLimitError: Error code: 429 - You have exceeded the 5-hour usage quota. It will reset at 2026-11-28 15:12:26 +0800 CST. We recommend upgrading your plan for more quota, or waiting for the reset. Request id: 021795836728835276b7ea097d56db2840fe05b4d1a72915c75bc; retry in 4s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 021795836729010276b7ea097d56db2840fe05b4d1a7291f8bc3b; retry in 1s
+[llm] RateLimitError: Error code: 429 - You have exceeded the 5-hour usage quota. It will reset at 2026-11-28 15:12:26 +0800 CST. We recommend upgrading your plan for more quota, or waiting for the reset. Request id: 021795836729377276b7ea097d56db2840fe05b4d1a7291e10f6c; retry in 1s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 021795836730119276b7ea097d56db2840fe05b4d1a7291b2b96b; retry in 2s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 021795836730486276b7ea097d56db2840fe05b4d1a7291561c30; retry in 2s
+[llm] RateLimitError: Error code: 429 - You have exceeded the 5-hour usage quota. It will reset at 2026-11-28 15:12:26 +0800 CST. We recommend upgrading your plan for more quota, or waiting for the reset. Request id: 021795836732257276b7ea097d56db2840fe05b4d1a7291b52d05; retry in 4s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 021795836732601276b7ea097d56db2840fe05b4d1a7291c74799; retry in 4s
+[llm] RateLimitError: Error code: 429 - You have exceeded the 5-hour usage quota. It will reset at 2026-11-28 15:12:26 +0800 CST. We recommend upgrading your plan for more quota, or waiting for the reset. Request id: 021795836732955276b7ea097d56db2840fe05b4d1a7291ffdd8d; retry in 8s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 021795836736393276b7ea097d56db2840fe05b4d1a7291e72cbf; retry in 8s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 021795836736731276b7ea097d56db2840fe05b4d1a7291ef6015; retry in 8s
+[llm] RateLimitError: Error code: 429 - You have exceeded the 5-hour usage quota. It will reset at 2026-11-28 15:12:26 +0800 CST. We recommend upgrading your plan for more quota, or waiting for the reset. Request id: 021795836743587276b7ea097d56db2840fe05b4d1a729115430d; retry in 1s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 021795836744712276b7ea097d56db2840fe05b4d1a72917cbf6f; retry in 2s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 021795836746827276b7ea097d56db2840fe05b4d1a7291f3a780; retry in 4s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 021795836747923276b7ea097d56db2840fe05b4d1a7291be3671; retry in 1s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 021795836749031276b7ea097d56db2840fe05b4d1a7291b70cd8; retry in 2s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 021795836750946276b7ea097d56db2840fe05b4d1a729180fc5f; retry in 8s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 0217958367510551e8780d621ef24392ceed1bb945d0246a82f4e; retry in 1s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 021795836751134276b7ea097d56db2840fe05b4d1a7291bbcc6d; retry in 4s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 021795836752151276b7ea097d56db2840fe05b4d1a729197343e; retry in 2s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 021795836754271276b7ea097d56db2840fe05b4d1a7291a3b2b6; retry in 4s
+[llm] RateLimitError: Error code: 429 - You have exceeded the 5-hour usage quota. It will reset at 2026-11-28 15:12:26 +0800 CST. We recommend upgrading your plan for more quota, or waiting for the reset. Request id: 021795836755236276b7ea097d56db2840fe05b4d1a729127bd07; retry in 8s
+[llm] RateLimitError: Error code: 429 - You have exceeded the 5-hour usage quota. It will reset at 2026-11-28 15:12:26 +0800 CST. We recommend upgrading your plan for more quota, or waiting for the reset. Request id: 021795836758392276b7ea097d56db2840fe05b4d1a7291704937; retry in 8s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 021795836759909276b7ea097d56db2840fe05b4d1a72916f27ac; retry in 1s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 021795836761015276b7ea097d56db2840fe05b4d1a7291764ce4; retry in 2s
+[llm] RateLimitError: Error code: 429 - You have exceeded the 5-hour usage quota. It will reset at 2026-11-28 15:12:26 +0800 CST. We recommend upgrading your plan for more quota, or waiting for the reset. Request id: 021795836763116276b7ea097d56db2840fe05b4d1a729114188a; retry in 4s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 021795836765134276b7ea097d56db2840fe05b4d1a7291c5c160; retry in 1s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 021795836766239276b7ea097d56db2840fe05b4d1a72914fa97d; retry in 2s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 021795836767226276b7ea097d56db2840fe05b4d1a7291539bee; retry in 8s
+[llm] RateLimitError: Error code: 429 - You have exceeded the 5-hour usage quota. It will reset at 2026-11-28 15:12:26 +0800 CST. We recommend upgrading your plan for more quota, or waiting for the reset. Request id: 021795836767651276b7ea097d56db2840fe05b4d1a72917768e2; retry in 1s
+[llm] RateLimitError: Error code: 429 - You have exceeded the 5-hour usage quota. It will reset at 2026-11-28 15:12:26 +0800 CST. We recommend upgrading your plan for more quota, or waiting for the reset. Request id: 021795836768339276b7ea097d56db2840fe05b4d1a729170e62a; retry in 4s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 021795836768826276b7ea097d56db2840fe05b4d1a7291b06176; retry in 2s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 021795836770924276b7ea097d56db2840fe05b4d1a7291500f58; retry in 4s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 021795836772455276b7ea097d56db2840fe05b4d1a72911de83d; retry in 8s
+[llm] RateLimitError: Error code: 429 - You have exceeded the 5-hour usage quota. It will reset at 2026-11-28 15:12:26 +0800 CST. We recommend upgrading your plan for more quota, or waiting for the reset. Request id: 021795836774994276b7ea097d56db2840fe05b4d1a7291b77d84; retry in 8s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 021795836776181276b7ea097d56db2840fe05b4d1a72912574ea; retry in 1s
+[llm] RateLimitError: Error code: 429 - You have exceeded the 5-hour usage quota. It will reset at 2026-11-28 15:12:26 +0800 CST. We recommend upgrading your plan for more quota, or waiting for the reset. Request id: 021795836777296276b7ea097d56db2840fe05b4d1a72914c3dfb; retry in 2s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 021795836779431276b7ea097d56db2840fe05b4d1a7291faaf0c; retry in 4s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 021795836782537276b7ea097d56db2840fe05b4d1a7291d616b7; retry in 1s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 021795836783547276b7ea097d56db2840fe05b4d1a7291ca34ca; retry in 8s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 02179583678369529636d5ecc874239c049517281a31e01412928; retry in 2s
+[llm] RateLimitError: Error code: 429 - You have exceeded the 5-hour usage quota. It will reset at 2026-11-28 15:12:26 +0800 CST. We recommend upgrading your plan for more quota, or waiting for the reset. Request id: 021795836783921276b7ea097d56db2840fe05b4d1a72919278f3; retry in 1s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 021795836785031276b7ea097d56db2840fe05b4d1a72919101dd; retry in 2s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 021795836785791276b7ea097d56db2840fe05b4d1a7291fe3cf7; retry in 4s
+[llm] RateLimitError: Error code: 429 - You have exceeded the 5-hour usage quota. It will reset at 2026-11-28 15:12:26 +0800 CST. We recommend upgrading your plan for more quota, or waiting for the reset. Request id: 021795836787125276b7ea097d56db2840fe05b4d1a72918b3d5d; retry in 4s
+[llm] RateLimitError: Error code: 429 - You have exceeded the 5-hour usage quota. It will reset at 2026-11-28 15:12:26 +0800 CST. We recommend upgrading your plan for more quota, or waiting for the reset. Request id: 021795836789906276b7ea097d56db2840fe05b4d1a72916f78d1; retry in 8s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 021795836791243276b7ea097d56db2840fe05b4d1a72911085db; retry in 8s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 021795836792795276b7ea097d56db2840fe05b4d1a7291c9ac6d; retry in 1s
+[llm] RateLimitError: Error code: 429 - You have exceeded the 5-hour usage quota. It will reset at 2026-11-28 15:12:26 +0800 CST. We recommend upgrading your plan for more quota, or waiting for the reset. Request id: 021795836793912276b7ea097d56db2840fe05b4d1a7291d7e2f4; retry in 2s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 021795836796080276b7ea097d56db2840fe05b4d1a729187df75; retry in 4s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 021795836800310276b7ea097d56db2840fe05b4d1a7291dd8802; retry in 8s
+[llm] RateLimitError: Error code: 429 - You have exceeded the 5-hour usage quota. It will reset at 2026-11-28 15:12:26 +0800 CST. We recommend upgrading your plan for more quota, or waiting for the reset. Request id: 021795836801386276b7ea097d56db2840fe05b4d1a729169a7ea; retry in 1s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 021795836802503276b7ea097d56db2840fe05b4d1a7291c8af5e; retry in 2s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 021795836803532276b7ea097d56db2840fe05b4d1a7291749854; retry in 1s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 021795836804606276b7ea097d56db2840fe05b4d1a72918ed68e; retry in 4s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 021795836804682f0644a9747ad3d38d721f78a849566c61a7f97; retry in 2s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 021795836806808276b7ea097d56db2840fe05b4d1a72918c0ef0; retry in 4s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 021795836808710276b7ea097d56db2840fe05b4d1a729112618e; retry in 8s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 021795836809543276b7ea097d56db2840fe05b4d1a729149a9b3; retry in 1s
+[llm] RateLimitError: Error code: 429 - You have exceeded the 5-hour usage quota. It will reset at 2026-11-28 15:12:26 +0800 CST. We recommend upgrading your plan for more quota, or waiting for the reset. Request id: 021795836810638276b7ea097d56db2840fe05b4d1a7291506cea; retry in 2s
+[llm] RateLimitError: Error code: 429 - You have exceeded the 5-hour usage quota. It will reset at 2026-11-28 15:12:26 +0800 CST. We recommend upgrading your plan for more quota, or waiting for the reset. Request id: 021795836810930276b7ea097d56db2840fe05b4d1a7291ee99e7; retry in 8s
+[llm] RateLimitError: Error code: 429 - You have exceeded the 5-hour usage quota. It will reset at 2026-11-28 15:12:26 +0800 CST. We recommend upgrading your plan for more quota, or waiting for the reset. Request id: 021795836812748276b7ea097d56db2840fe05b4d1a7291a822d2; retry in 4s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 021795836816886f03de131648b6a84481dc8a11850669dcf7314; retry in 8s
+[llm] RateLimitError: Error code: 429 - You have exceeded the 5-hour usage quota. It will reset at 2026-11-28 15:12:26 +0800 CST. We recommend upgrading your plan for more quota, or waiting for the reset. Request id: 021795836817487276b7ea097d56db2840fe05b4d1a7291cb5bd7; retry in 1s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 021795836818616276b7ea097d56db2840fe05b4d1a7291cd712d; retry in 2s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 021795836820738276b7ea097d56db2840fe05b4d1a7291107d54; retry in 4s
+[llm] RateLimitError: Error code: 429 - Requests are too frequent. Please reduce your request frequency, wait a short moment, and retry your request. Request id: 021795836824908276b7ea097d56db2840fe05b4d1a72912594c7; retry in 8s
+[llm] RateLimitError: Error code: 429 - You have exceeded the 5-hour usage quota. It will reset at 2026-11-28 15:12:26 +0800 CST. We recommend upgrading your plan for more quota, or waiting for the reset. Request id: 021795836828862276b7ea097d56db2840fe05b4d1a7291bdb9f4; retry in 1s
+[llm] RateLimitError: Error code: 429 - You have exceeded the 5-hour usage quota. It will reset at 2026-11-28 15:12:26 +0800 CST. We recommend upgrading your plan for more quota, or waiting for the reset. Request id: 021795836829987276b7ea097d56db2840fe05b4d1a7291b442ae; retry in 2s
+[llm] RateLimitError: Error code: 429 - You have exceeded the 5-hour usage quota. It will reset at 2026-11-28 15:12:26 +0800 CST. We recommend upgrading your plan for more quota, or waiting for the reset. Request id: 021795836832115276b7ea097d56db2840fe05b4d1a7291442b07; retry in 4s
+[llm] RateLimitError: Error code: 429 - You have exceeded the 5-hour usage quota. It will reset at 2026-11-28 15:12:26 +0800 CST. We recommend upgrading your plan for more quota, or waiting for the reset. Request id: 021795836836258276b7ea097d56db2840fe05b4d1a7291313bb4; retry in 8s
+{
+  "config": {
+    "dataset": "classeval",
+    "model": "doubao-seed-2-1-lite-260915",
+    "prompt": "direct",
+    "feedback": "rag",
+    "rounds": 15,
+    "init": "/root/cangjie/results/review/r0/doubao21l_ce_direct_r0.jsonl",
+    "strip_main": true,
+    "compile_only_feedback": false,
+    "all_tests": true,
+    "temperature": 0.3,
+    "limit": 0,
+    "ids": null,
+    "workers": 4,
+    "output": "/root/cangjie/results/revision/runs/doubao21l_ce_direct_rag15_rep2.jsonl"
+  },
+  "n": 84,
+  "prompt_version": 2,
+  "model_resolved": "doubao-seed-2-1-lite-260915",
+  "temperature_used": [
+    0.3
+  ],
+  "served_models": [
+    "doubao-seed-2-1-lite-260915"
+  ],
+  "pass@1_by_round": [
+    2.38,
+    7.14,
+    14.29,
+    21.43,
+    25.0,
+    25.0,
+    26.19,
+    27.38,
+    28.57,
+    29.76,
+    32.14,
+    32.14,
+    33.33,
+    34.52,
+    34.52,
+    34.52
+  ],
+  "round0_compile_rate": 3.57,
+  "total_prompt_tokens": 4469686,
+  "total_completion_tokens": 2401199,
+  "errors": 43
+}
+[resume] 已完成 41/84 题，跳过
+  0%|          | 0/43 [00:00<?, ?it/s]  2%|▏         | 1/43 [23:35<16:30:44, 1415.36s/it]  5%|▍         | 2/43 [32:18<10:08:38, 890.70s/it]   7%|▋         | 3/43 [33:48<5:49:57, 524.95s/it]   9%|▉         | 4/43 [49:11<7:23:14, 681.91s/it] 12%|█▏        | 5/43 [1:01:12<7:20:52, 696.12s/it] 14%|█▍        | 6/43 [1:05:40<5:39:37, 550.74s/it] 16%|█▋        | 7/43 [1:29:39<8:24:40, 841.13s/it] 19%|█▊        | 8/43 [1:32:36<6:07:12, 629.51s/it] 21%|██        | 9/43 [1:33:22<4:13:28, 447.31s/it] 23%|██▎       | 10/43 [1:35:30<3:11:42, 348.57s/it] 26%|██▌       | 11/43 [1:39:00<2:43:17, 306.18s/it] 28%|██▊       | 12/43 [1:45:14<2:48:46, 326.67s/it] 30%|███       | 13/43 [1:46:04<2:01:32, 243.08s/it] 33%|███▎      | 14/43 [1:49:02<1:47:54, 223.28s/it] 35%|███▍      | 15/43 [1:50:43<1:27:04, 186.59s/it] 37%|███▋      | 16/43 [1:53:47<1:23:32, 185.65s/it] 40%|███▉      | 17/43 [2:05:38<2:28:58, 343.77s/it] 42%|████▏     | 18/43 [2:05:44<1:40:56, 242.25s/it] 44%|████▍     | 19/43 [2:06:10<1:10:54, 177.28s/it] 47%|████▋     | 20/43 [2:07:26<56:19, 146.94s/it]  /usr/lib/python3.14/multiprocessing/resource_tracker.py:396: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown: {'/mp-mk_02n6t'}
+  warnings.warn(
+[resume] 已完成 61/84 题，跳过
+  0%|          | 0/23 [00:00<?, ?it/s]  4%|▍         | 1/23 [00:45<16:48, 45.84s/it]  9%|▊         | 2/23 [02:26<27:23, 78.28s/it] 13%|█▎        | 3/23 [06:20<49:45, 149.27s/it] 17%|█▋        | 4/23 [08:20<43:39, 137.86s/it] 22%|██▏       | 5/23 [10:05<37:42, 125.69s/it] 26%|██▌       | 6/23 [11:15<30:18, 106.99s/it] 30%|███       | 7/23 [16:00<44:03, 165.24s/it] 35%|███▍      | 8/23 [17:02<33:02, 132.17s/it] 39%|███▉      | 9/23 [20:56<38:14, 163.92s/it] 43%|████▎     | 10/23 [22:53<32:23, 149.48s/it] 48%|████▊     | 11/23 [24:04<25:05, 125.47s/it] 52%|█████▏    | 12/23 [24:16<16:42, 91.14s/it]  57%|█████▋    | 13/23 [26:31<17:23, 104.39s/it] 61%|██████    | 14/23 [28:04<15:09, 101.04s/it] 65%|██████▌   | 15/23 [29:32<12:55, 96.99s/it]  70%|██████▉   | 16/23 [29:57<08:46, 75.27s/it] 74%|███████▍  | 17/23 [31:03<07:15, 72.60s/it] 78%|███████▊  | 18/23 [32:19<06:07, 73.41s/it] 83%|████████▎ | 19/23 [40:18<13:01, 195.47s/it] 87%|████████▋ | 20/23 [44:41<10:47, 215.71s/it] 91%|█████████▏| 21/23 [48:11<07:07, 213.88s/it] 96%|█████████▌| 22/23 [52:33<03:48, 228.25s/it]100%|██████████| 23/23 [1:02:37<00:00, 340.99s/it]100%|██████████| 23/23 [1:02:37<00:00, 163.35s/it]
+[llm] RateLimitError: Error code: 429 - The service is currently unable to handle additional requests due to server overload. Please retry later. Request id: 021795851781999fe278ef4a49fd99537752324bd80717ad83307; retry in 1s
+{
+  "config": {
+    "dataset": "classeval",
+    "model": "doubao-seed-2-1-lite-260915",
+    "prompt": "direct",
+    "feedback": "rag",
+    "rounds": 15,
+    "init": "/root/cangjie/results/review/r0/doubao21l_ce_direct_r0.jsonl",
+    "strip_main": true,
+    "compile_only_feedback": false,
+    "all_tests": true,
+    "temperature": 0.3,
+    "limit": 0,
+    "ids": null,
+    "workers": 8,
+    "output": "/root/cangjie/results/revision/runs/doubao21l_ce_direct_rag15_rep2.jsonl"
+  },
+  "n": 84,
+  "prompt_version": 2,
+  "model_resolved": "doubao-seed-2-1-lite-260915",
+  "temperature_used": [
+    0.3
+  ],
+  "served_models": [
+    "doubao-seed-2-1-lite-260915"
+  ],
+  "pass@1_by_round": [
+    2.38,
+    10.71,
+    21.43,
+    32.14,
+    39.29,
+    42.86,
+    44.05,
+    48.81,
+    51.19,
+    53.57,
+    55.95,
+    57.14,
+    58.33,
+    59.52,
+    60.71,
+    60.71
+  ],
+  "round0_compile_rate": 5.95,
+  "total_prompt_tokens": 10990059,
+  "total_completion_tokens": 6292007,
+  "errors": 0
+}

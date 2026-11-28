@@ -1,0 +1,56 @@
+  0%|          | 0/84 [00:00<?, ?it/s]  1%|          | 1/84 [00:04<06:32,  4.72s/it]  2%|▏         | 2/84 [01:21<1:04:23, 47.12s/it]  4%|▎         | 3/84 [04:00<2:12:34, 98.20s/it]  5%|▍         | 4/84 [04:38<1:39:04, 74.30s/it]  6%|▌         | 5/84 [06:36<1:58:31, 90.02s/it]  7%|▋         | 6/84 [06:37<1:17:57, 59.97s/it]  8%|▊         | 7/84 [06:49<56:33, 44.07s/it]   10%|▉         | 8/84 [07:37<57:39, 45.52s/it]/usr/lib/python3.14/multiprocessing/resource_tracker.py:396: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown: {'/mp-cuchgx18'}
+  warnings.warn(
+[resume] 已完成 6/84 题，跳过
+  0%|          | 0/78 [00:00<?, ?it/s]  1%|▏         | 1/78 [00:12<16:19, 12.73s/it]  3%|▎         | 2/78 [01:21<57:33, 45.44s/it]  4%|▍         | 3/78 [02:23<1:06:43, 53.39s/it]  5%|▌         | 4/78 [02:25<40:39, 32.97s/it]    6%|▋         | 5/78 [02:27<26:31, 21.80s/it]  8%|▊         | 6/78 [02:29<18:03, 15.05s/it]/usr/lib/python3.14/multiprocessing/resource_tracker.py:396: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown: {'/mp-jx5yolv_'}
+  warnings.warn(
+  0%|          | 0/84 [00:00<?, ?it/s]  1%|          | 1/84 [01:06<1:31:25, 66.09s/it]  2%|▏         | 2/84 [01:08<39:14, 28.71s/it]    4%|▎         | 3/84 [02:12<1:00:21, 44.71s/it]  5%|▍         | 4/84 [03:17<1:10:27, 52.84s/it]  6%|▌         | 5/84 [03:39<54:36, 41.48s/it]    7%|▋         | 6/84 [04:34<1:00:12, 46.32s/it]  8%|▊         | 7/84 [04:36<40:41, 31.71s/it]   10%|▉         | 8/84 [05:35<51:23, 40.57s/it] 11%|█         | 9/84 [07:15<1:13:46, 59.02s/it] 12%|█▏        | 10/84 [07:35<58:06, 47.12s/it]  13%|█▎        | 11/84 [07:37<40:15, 33.08s/it] 14%|█▍        | 12/84 [07:39<28:29, 23.74s/it] 15%|█▌        | 13/84 [08:11<30:56, 26.15s/it] 17%|█▋        | 14/84 [08:14<22:15, 19.08s/it] 18%|█▊        | 15/84 [10:37<1:04:59, 56.51s/it] 19%|█▉        | 16/84 [11:13<57:08, 50.42s/it]   20%|██        | 17/84 [11:29<44:42, 40.03s/it] 21%|██▏       | 18/84 [11:44<35:43, 32.48s/it] 23%|██▎       | 19/84 [12:02<30:26, 28.10s/it] 24%|██▍       | 20/84 [12:04<21:49, 20.46s/it] 25%|██▌       | 21/84 [12:23<20:59, 19.99s/it] 26%|██▌       | 22/84 [12:39<19:15, 18.63s/it] 27%|██▋       | 23/84 [13:42<32:33, 32.03s/it] 29%|██▊       | 24/84 [14:04<29:04, 29.08s/it] 30%|██▉       | 25/84 [14:07<20:50, 21.19s/it] 31%|███       | 26/84 [15:25<36:56, 38.21s/it] 32%|███▏      | 27/84 [15:27<26:08, 27.51s/it] 33%|███▎      | 28/84 [15:42<22:10, 23.75s/it] 35%|███▍      | 29/84 [16:09<22:25, 24.46s/it] 36%|███▌      | 30/84 [18:07<47:26, 52.72s/it] 37%|███▋      | 31/84 [18:54<44:52, 50.81s/it] 38%|███▊      | 32/84 [20:29<55:42, 64.28s/it] 39%|███▉      | 33/84 [21:33<54:24, 64.01s/it] 40%|████      | 34/84 [21:35<37:48, 45.38s/it] 42%|████▏     | 35/84 [21:36<26:21, 32.28s/it] 43%|████▎     | 36/84 [21:38<18:35, 23.24s/it] 44%|████▍     | 37/84 [22:14<21:07, 26.97s/it] 45%|████▌     | 38/84 [23:47<35:52, 46.79s/it] 46%|████▋     | 39/84 [24:28<33:42, 44.94s/it] 48%|████▊     | 40/84 [25:51<41:19, 56.36s/it] 49%|████▉     | 41/84 [27:16<46:36, 65.04s/it] 50%|█████     | 42/84 [29:25<58:56, 84.21s/it] 51%|█████     | 43/84 [30:16<50:49, 74.37s/it] 52%|█████▏    | 44/84 [31:10<45:21, 68.04s/it] 54%|█████▎    | 45/84 [32:29<46:26, 71.45s/it] 55%|█████▍    | 46/84 [32:33<32:20, 51.06s/it] 56%|█████▌    | 47/84 [33:44<35:10, 57.03s/it] 57%|█████▋    | 48/84 [35:02<38:01, 63.38s/it] 58%|█████▊    | 49/84 [35:12<27:35, 47.29s/it] 60%|█████▉    | 50/84 [35:20<20:10, 35.60s/it] 61%|██████    | 51/84 [35:21<13:54, 25.29s/it] 62%|██████▏   | 52/84 [35:48<13:45, 25.81s/it] 63%|██████▎   | 53/84 [35:50<09:41, 18.76s/it] 64%|██████▍   | 54/84 [37:03<17:28, 34.94s/it] 65%|██████▌   | 55/84 [37:42<17:26, 36.10s/it] 67%|██████▋   | 56/84 [38:12<15:58, 34.22s/it] 68%|██████▊   | 57/84 [39:07<18:14, 40.52s/it] 69%|██████▉   | 58/84 [39:31<15:28, 35.69s/it] 70%|███████   | 59/84 [39:38<11:17, 27.11s/it] 71%|███████▏  | 60/84 [39:42<08:01, 20.04s/it] 73%|███████▎  | 61/84 [39:44<05:36, 14.63s/it] 74%|███████▍  | 62/84 [40:01<05:39, 15.45s/it] 75%|███████▌  | 63/84 [41:41<14:13, 40.65s/it] 76%|███████▌  | 64/84 [41:43<09:43, 29.19s/it] 77%|███████▋  | 65/84 [41:50<07:08, 22.54s/it] 79%|███████▊  | 66/84 [42:23<07:38, 25.48s/it] 80%|███████▉  | 67/84 [42:27<05:25, 19.14s/it] 81%|████████  | 68/84 [42:29<03:44, 14.01s/it] 82%|████████▏ | 69/84 [42:36<02:57, 11.80s/it] 83%|████████▎ | 70/84 [43:09<04:13, 18.14s/it] 85%|████████▍ | 71/84 [43:21<03:33, 16.40s/it] 86%|████████▌ | 72/84 [43:23<02:24, 12.04s/it] 87%|████████▋ | 73/84 [44:49<06:17, 34.34s/it] 88%|████████▊ | 74/84 [44:52<04:08, 24.82s/it] 89%|████████▉ | 75/84 [46:30<07:02, 46.90s/it] 90%|█████████ | 76/84 [46:47<05:01, 37.74s/it] 92%|█████████▏| 77/84 [46:48<03:08, 26.90s/it] 93%|█████████▎| 78/84 [46:51<01:57, 19.62s/it] 94%|█████████▍| 79/84 [47:17<01:47, 21.58s/it] 95%|█████████▌| 80/84 [47:17<01:00, 15.18s/it] 96%|█████████▋| 81/84 [47:21<00:35, 11.76s/it] 98%|█████████▊| 82/84 [47:22<00:16,  8.40s/it] 99%|█████████▉| 83/84 [47:28<00:07,  7.94s/it]100%|██████████| 84/84 [50:45<00:00, 64.58s/it]100%|██████████| 84/84 [50:45<00:00, 36.26s/it]
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] InternalServerError: Error code: 524; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] InternalServerError: Error code: 502; retry in 1s
+{
+  "config": {
+    "dataset": "classeval",
+    "model": "gpt-6-luna",
+    "prompt": "direct",
+    "feedback": "rag",
+    "rounds": 5,
+    "init": "/root/cangjie/results/review/r0/gpt6l_ce_direct_r0.jsonl",
+    "strip_main": true,
+    "compile_only_feedback": false,
+    "all_tests": true,
+    "temperature": 0.3,
+    "limit": 0,
+    "ids": null,
+    "workers": 3,
+    "output": "/root/cangjie/results/revision/runs/gpt6l_ce_direct_rag_rep1.jsonl"
+  },
+  "n": 84,
+  "prompt_version": 2,
+  "model_resolved": "gpt-6-luna",
+  "temperature_used": [
+    0.3
+  ],
+  "served_models": [
+    "gpt-6-luna"
+  ],
+  "pass@1_by_round": [
+    23.81,
+    45.24,
+    51.19,
+    55.95,
+    59.52,
+    59.52
+  ],
+  "round0_compile_rate": 40.48,
+  "total_prompt_tokens": 1208617,
+  "total_completion_tokens": 263203,
+  "errors": 0
+}

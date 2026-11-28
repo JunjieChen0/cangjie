@@ -1,0 +1,98 @@
+  0%|          | 0/84 [00:00<?, ?it/s]  1%|          | 1/84 [00:04<06:33,  4.74s/it]  2%|▏         | 2/84 [02:51<2:16:44, 100.06s/it]  4%|▎         | 3/84 [05:40<2:57:38, 131.59s/it]  5%|▍         | 4/84 [06:04<1:58:59, 89.25s/it] [resume] 已完成 2/84 题，跳过
+  0%|          | 0/82 [00:00<?, ?it/s]  1%|          | 1/82 [01:29<2:00:55, 89.58s/it][resume] 已完成 3/84 题，跳过
+  0%|          | 0/81 [00:00<?, ?it/s]  1%|          | 1/81 [00:52<1:09:29, 52.12s/it][resume] 已完成 2/84 题，跳过
+  0%|          | 0/82 [00:00<?, ?it/s]  1%|          | 1/82 [08:00<10:48:08, 480.11s/it]  2%|▏         | 2/82 [09:37<5:40:17, 255.22s/it]   4%|▎         | 3/82 [09:52<3:11:17, 145.29s/it]  5%|▍         | 4/82 [09:53<1:55:03, 88.51s/it]   6%|▌         | 5/82 [14:15<3:13:30, 150.78s/it]  7%|▋         | 6/82 [17:06<3:20:02, 157.93s/it]  9%|▊         | 7/82 [17:29<2:21:58, 113.58s/it] 10%|▉         | 8/82 [18:00<1:47:43, 87.35s/it]  11%|█         | 9/82 [18:02<1:13:44, 60.61s/it] 12%|█▏        | 10/82 [18:12<54:01, 45.03s/it]  13%|█▎        | 11/82 [21:45<1:54:04, 96.40s/it] 15%|█▍        | 12/82 [24:14<2:11:21, 112.60s/it] 16%|█▌        | 13/82 [25:12<1:50:25, 96.02s/it]  17%|█▋        | 14/82 [25:33<1:23:11, 73.41s/it] 18%|█▊        | 15/82 [27:15<1:31:33, 82.00s/it] 20%|█▉        | 16/82 [27:34<1:09:25, 63.11s/it] 21%|██        | 17/82 [27:37<48:37, 44.88s/it]   22%|██▏       | 18/82 [30:45<1:33:44, 87.88s/it] 23%|██▎       | 19/82 [31:03<1:10:15, 66.92s/it] 24%|██▍       | 20/82 [31:31<56:54, 55.08s/it]   26%|██▌       | 21/82 [32:06<50:10, 49.35s/it] 27%|██▋       | 22/82 [32:09<35:14, 35.24s/it] 28%|██▊       | 23/82 [33:00<39:24, 40.08s/it] 29%|██▉       | 24/82 [33:30<35:40, 36.91s/it] 30%|███       | 25/82 [34:56<49:08, 51.73s/it] 32%|███▏      | 26/82 [36:13<55:16, 59.22s/it] 33%|███▎      | 27/82 [36:19<39:36, 43.21s/it] 34%|███▍      | 28/82 [38:42<1:06:04, 73.42s/it] 35%|███▌      | 29/82 [40:36<1:15:28, 85.43s/it] 37%|███▋      | 30/82 [41:13<1:01:27, 70.92s/it] 38%|███▊      | 31/82 [41:15<42:38, 50.16s/it]   39%|███▉      | 32/82 [41:16<29:38, 35.57s/it] 40%|████      | 33/82 [41:18<20:49, 25.50s/it] 41%|████▏     | 34/82 [44:25<59:12, 74.02s/it] 43%|████▎     | 35/82 [49:44<1:55:25, 147.35s/it] 44%|████▍     | 36/82 [50:02<1:23:19, 108.68s/it] 45%|████▌     | 37/82 [50:16<1:00:13, 80.29s/it]  46%|████▋     | 38/82 [53:42<1:26:24, 117.83s/it] 48%|████▊     | 39/82 [55:39<1:24:12, 117.49s/it] 49%|████▉     | 40/82 [58:24<1:32:18, 131.87s/it] 50%|█████     | 41/82 [1:01:58<1:47:00, 156.59s/it] 51%|█████     | 42/82 [1:03:11<1:27:36, 131.42s/it] 52%|█████▏    | 43/82 [1:03:14<1:00:17, 92.77s/it]  54%|█████▎    | 44/82 [1:06:55<1:23:15, 131.47s/it] 55%|█████▍    | 45/82 [1:07:25<1:02:17, 101.03s/it] 56%|█████▌    | 46/82 [1:09:43<1:07:13, 112.06s/it] 57%|█████▋    | 47/82 [1:11:02<59:34, 102.12s/it]   59%|█████▊    | 48/82 [1:11:04<40:47, 71.98s/it]  60%|█████▉    | 49/82 [1:13:05<47:48, 86.93s/it] 61%|██████    | 50/82 [1:13:08<32:48, 61.51s/it] 62%|██████▏   | 51/82 [1:14:57<39:12, 75.88s/it] 63%|██████▎   | 52/82 [1:18:26<57:50, 115.67s/it] 65%|██████▍   | 53/82 [1:21:21<1:04:31, 133.50s/it] 66%|██████▌   | 54/82 [1:22:02<49:22, 105.80s/it]   67%|██████▋   | 55/82 [1:22:14<34:59, 77.77s/it]  68%|██████▊   | 56/82 [1:22:52<28:30, 65.80s/it] 70%|██████▉   | 57/82 [1:23:48<26:13, 62.95s/it] 71%|███████   | 58/82 [1:23:50<17:51, 44.64s/it] 72%|███████▏  | 59/82 [1:24:02<13:16, 34.63s/it] 73%|███████▎  | 60/82 [1:25:03<15:40, 42.76s/it] 74%|███████▍  | 61/82 [1:25:06<10:48, 30.86s/it] 76%|███████▌  | 62/82 [1:25:09<07:27, 22.37s/it] 77%|███████▋  | 63/82 [1:26:08<10:35, 33.42s/it] 78%|███████▊  | 64/82 [1:26:19<07:58, 26.59s/it] 79%|███████▉  | 65/82 [1:26:21<05:26, 19.19s/it] 80%|████████  | 66/82 [1:26:28<04:10, 15.64s/it] 82%|████████▏ | 67/82 [1:27:32<07:32, 30.17s/it] 83%|████████▎ | 68/82 [1:29:07<11:35, 49.67s/it] 84%|████████▍ | 69/82 [1:29:09<07:39, 35.37s/it] 85%|████████▌ | 70/82 [1:29:13<05:10, 25.87s/it] 87%|████████▋ | 71/82 [1:29:15<03:26, 18.80s/it] 88%|████████▊ | 72/82 [1:30:08<04:50, 29.09s/it] 89%|████████▉ | 73/82 [1:30:23<03:43, 24.78s/it] 90%|█████████ | 74/82 [1:30:25<02:22, 17.84s/it] 91%|█████████▏| 75/82 [1:30:27<01:32, 13.21s/it] 93%|█████████▎| 76/82 [1:30:37<01:12, 12.14s/it] 94%|█████████▍| 77/82 [1:30:40<00:46,  9.29s/it] 95%|█████████▌| 78/82 [1:30:42<00:28,  7.14s/it] 96%|█████████▋| 79/82 [1:30:47<00:20,  6.67s/it] 98%|█████████▊| 80/82 [1:31:20<00:28, 14.48s/it] 99%|█████████▉| 81/82 [1:34:13<01:02, 62.11s/it]100%|██████████| 82/82 [1:40:01<00:00, 147.73s/it]100%|██████████| 82/82 [1:40:01<00:00, 73.18s/it] 
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] InternalServerError: Error code: 524; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] APITimeoutError: Request timed out.; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 2s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 2s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 2s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 2s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 2s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] InternalServerError: Error code: 502; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] InternalServerError: Error code: 502; retry in 1s
+{
+  "config": {
+    "dataset": "classeval",
+    "model": "gpt-6-luna",
+    "prompt": "direct",
+    "feedback": "agent",
+    "rounds": 15,
+    "init": "/home/ubuntu/cangjie/results/review/r0/gpt6l_ce_direct_r0.jsonl",
+    "strip_main": true,
+    "compile_only_feedback": false,
+    "all_tests": true,
+    "temperature": 0.3,
+    "limit": 0,
+    "ids": null,
+    "workers": 4,
+    "output": "/home/ubuntu/cangjie/results/revision/runs/gpt6l_ce_direct_agent15_rep2.jsonl"
+  },
+  "n": 84,
+  "prompt_version": 2,
+  "model_resolved": "gpt-6-luna",
+  "temperature_used": [
+    0.3
+  ],
+  "served_models": [
+    "gpt-6-luna"
+  ],
+  "pass@1_by_round": [
+    23.81,
+    42.86,
+    51.19,
+    54.76,
+    57.14,
+    59.52,
+    59.52,
+    59.52,
+    59.52,
+    59.52,
+    60.71,
+    60.71,
+    60.71,
+    60.71,
+    60.71,
+    60.71
+  ],
+  "round0_compile_rate": 40.48,
+  "total_prompt_tokens": 4893064,
+  "total_completion_tokens": 555263,
+  "errors": 0
+}

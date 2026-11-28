@@ -250,6 +250,51 @@
       "cny": 10678.44
     },
     {
+      "category": "revision",
+      "model": "deepseek-v4-1-flash-261017",
+      "runs": 6,
+      "prompt_tokens": 27373131,
+      "completion_tokens": 75150890,
+      "usd": 98.34,
+      "cny": 655.95
+    },
+    {
+      "category": "revision",
+      "model": "kimi-k3-1-pro-261024",
+      "runs": 6,
+      "prompt_tokens": 4082734,
+      "completion_tokens": 9008759,
+      "usd": 99.8,
+      "cny": 665.67
+    },
+    {
+      "category": "revision",
+      "model": "doubao-seed-2-1-lite-260915",
+      "runs": 6,
+      "prompt_tokens": 58871084,
+      "completion_tokens": 36715526,
+      "usd": 21.92,
+      "cny": 146.23
+    },
+    {
+      "category": "revision",
+      "model": "gpt-6-luna",
+      "runs": 15,
+      "prompt_tokens": 56459806,
+      "completion_tokens": 6797463,
+      "usd": 9.04,
+      "cny": 60.33
+    },
+    {
+      "category": "revision",
+      "model": "all",
+      "runs": 33,
+      "prompt_tokens": 146786755,
+      "completion_tokens": 127672638,
+      "usd": 229.11,
+      "cny": 1528.18
+    },
+    {
       "category": "pilot",
       "model": "doubao-seed-2-0-mini-260428",
       "runs": 85,
@@ -360,11 +405,11 @@
     {
       "category": "formal",
       "model": "all",
-      "runs": 1292,
-      "prompt_tokens": 1008547768,
-      "completion_tokens": 1528715198,
-      "usd": 1726.74,
-      "cny": 11517.34
+      "runs": 1325,
+      "prompt_tokens": 1155334523,
+      "completion_tokens": 1656387836,
+      "usd": 1955.85,
+      "cny": 13045.52
     },
     {
       "category": "total",
@@ -378,20 +423,20 @@
     {
       "category": "total",
       "model": "deepseek-v4-1-flash-261017",
-      "runs": 201,
-      "prompt_tokens": 79239118,
-      "completion_tokens": 173898537,
-      "usd": 232.33,
-      "cny": 1549.67
+      "runs": 207,
+      "prompt_tokens": 106612249,
+      "completion_tokens": 249049427,
+      "usd": 330.68,
+      "cny": 2205.62
     },
     {
       "category": "total",
       "model": "kimi-k3-1-pro-261024",
-      "runs": 181,
-      "prompt_tokens": 47979038,
-      "completion_tokens": 80102614,
-      "usd": 910.15,
-      "cny": 6070.71
+      "runs": 187,
+      "prompt_tokens": 52061772,
+      "completion_tokens": 89111373,
+      "usd": 1009.95,
+      "cny": 6736.38
     },
     {
       "category": "total",
@@ -405,11 +450,11 @@
     {
       "category": "total",
       "model": "doubao-seed-2-1-lite-260915",
-      "runs": 143,
-      "prompt_tokens": 154690668,
-      "completion_tokens": 167402117,
-      "usd": 86.32,
-      "cny": 575.74
+      "runs": 149,
+      "prompt_tokens": 213561752,
+      "completion_tokens": 204117643,
+      "usd": 108.24,
+      "cny": 721.97
     },
     {
       "category": "total",
@@ -432,11 +477,11 @@
     {
       "category": "total",
       "model": "gpt-6-luna",
-      "runs": 141,
-      "prompt_tokens": 85403352,
-      "completion_tokens": 27505185,
-      "usd": 22.29,
-      "cny": 148.69
+      "runs": 156,
+      "prompt_tokens": 141863158,
+      "completion_tokens": 34302648,
+      "usd": 31.34,
+      "cny": 209.02
     },
     {
       "category": "total",
@@ -450,11 +495,11 @@
     {
       "category": "total",
       "model": "all",
-      "runs": 1499,
-      "prompt_tokens": 1042630916,
-      "completion_tokens": 1565901314,
-      "usd": 1763.5,
-      "cny": 11762.56
+      "runs": 1532,
+      "prompt_tokens": 1189417671,
+      "completion_tokens": 1693573952,
+      "usd": 1992.61,
+      "cny": 13290.74
     }
   ]
 }

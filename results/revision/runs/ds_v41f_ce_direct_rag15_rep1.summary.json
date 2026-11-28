@@ -1,0 +1,52 @@
+{
+  "config": {
+    "dataset": "classeval",
+    "model": "deepseek-v4-1-flash-261017",
+    "prompt": "direct",
+    "feedback": "rag",
+    "rounds": 15,
+    "init": "/root/cangjie/results/stage3/r0/ds_v41f_ce_direct_r0.jsonl",
+    "strip_main": true,
+    "compile_only_feedback": false,
+    "all_tests": true,
+    "temperature": 0.3,
+    "limit": 0,
+    "ids": null,
+    "workers": 6,
+    "output": "/root/cangjie/results/revision/runs/ds_v41f_ce_direct_rag15_rep1.jsonl"
+  },
+  "n": 84,
+  "prompt_version": 2,
+  "model_resolved": "deepseek-v4-1-flash-261017",
+  "temperature_used": [
+    0.3
+  ],
+  "served_models": [
+    "DeepSeek-V4.1-Flash-261017",
+    "deepseek-v4-1-flash-261017",
+    "deepseek-v4.1-flash",
+    "deepseek-v4.1-flash-1017"
+  ],
+  "pass@1_by_round": [
+    25.0,
+    57.14,
+    64.29,
+    65.48,
+    70.24,
+    71.43,
+    73.81,
+    75.0,
+    77.38,
+    77.38,
+    77.38,
+    79.76,
+    79.76,
+    79.76,
+    79.76,
+    79.76
+  ],
+  "round0_compile_rate": 44.05,
+  "total_prompt_tokens": 5233301,
+  "total_completion_tokens": 14405578,
+  "errors": 0
+}

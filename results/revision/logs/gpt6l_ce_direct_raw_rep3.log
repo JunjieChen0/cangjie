@@ -1,0 +1,63 @@
+  0%|          | 0/84 [00:00<?, ?it/s]  1%|          | 1/84 [00:03<05:21,  3.87s/it]  2%|▏         | 2/84 [02:59<2:23:30, 105.00s/it]  4%|▎         | 3/84 [04:50<2:25:14, 107.59s/it]  5%|▍         | 4/84 [05:28<1:47:08, 80.35s/it]   6%|▌         | 5/84 [06:10<1:27:12, 66.24s/it]  7%|▋         | 6/84 [06:11<57:36, 44.31s/it]    8%|▊         | 7/84 [06:12<38:22, 29.91s/it] 10%|▉         | 8/84 [06:31<33:31, 26.47s/it] 11%|█         | 9/84 [08:06<1:00:01, 48.02s/it] 12%|█▏        | 10/84 [08:35<51:55, 42.10s/it]  13%|█▎        | 11/84 [08:37<36:10, 29.73s/it] 14%|█▍        | 12/84 [09:41<48:23, 40.33s/it] 15%|█▌        | 13/84 [10:34<52:08, 44.06s/it] 17%|█▋        | 14/84 [11:56<1:04:56, 55.67s/it] 18%|█▊        | 15/84 [12:16<51:28, 44.76s/it]   19%|█▉        | 16/84 [12:30<40:20, 35.59s/it] 20%|██        | 17/84 [12:50<34:35, 30.98s/it] 21%|██▏       | 18/84 [13:17<32:33, 29.60s/it] 23%|██▎       | 19/84 [13:20<23:20, 21.54s/it] 24%|██▍       | 20/84 [14:09<31:56, 29.95s/it] 25%|██▌       | 21/84 [14:38<31:05, 29.61s/it] 26%|██▌       | 22/84 [14:59<27:47, 26.90s/it] 27%|██▋       | 23/84 [15:15<24:13, 23.83s/it] 29%|██▊       | 24/84 [15:17<17:11, 17.20s/it] 30%|██▉       | 25/84 [16:05<25:59, 26.43s/it] 31%|███       | 26/84 [16:17<21:18, 22.04s/it] 32%|███▏      | 27/84 [16:25<17:06, 18.01s/it] 33%|███▎      | 28/84 [16:35<14:34, 15.62s/it] 35%|███▍      | 29/84 [18:11<36:26, 39.75s/it] 36%|███▌      | 30/84 [18:30<30:00, 33.34s/it] 37%|███▋      | 31/84 [18:55<27:12, 30.80s/it] 38%|███▊      | 32/84 [20:46<47:30, 54.82s/it] 39%|███▉      | 33/84 [20:48<33:08, 38.99s/it] 40%|████      | 34/84 [20:48<22:53, 27.47s/it] 42%|████▏     | 35/84 [20:50<16:07, 19.74s/it] 43%|████▎     | 36/84 [20:51<11:19, 14.16s/it] 44%|████▍     | 37/84 [20:59<09:40, 12.35s/it] 45%|████▌     | 38/84 [21:31<14:00, 18.27s/it] 46%|████▋     | 39/84 [21:56<15:12, 20.28s/it] 48%|████▊     | 40/84 [22:55<23:26, 31.96s/it] 49%|████▉     | 41/84 [23:50<27:47, 38.77s/it] 50%|█████     | 42/84 [24:21<25:25, 36.31s/it] 51%|█████     | 43/84 [24:49<23:15, 34.04s/it] 52%|█████▏    | 44/84 [25:33<24:42, 37.06s/it] 54%|█████▎    | 45/84 [25:36<17:21, 26.70s/it] 55%|█████▍    | 46/84 [25:41<12:43, 20.08s/it] 56%|█████▌    | 47/84 [26:16<15:07, 24.53s/it] 57%|█████▋    | 48/84 [27:02<18:38, 31.07s/it] 58%|█████▊    | 49/84 [27:30<17:39, 30.26s/it] 60%|█████▉    | 50/84 [27:31<12:10, 21.49s/it] 61%|██████    | 51/84 [28:07<14:05, 25.61s/it] 62%|██████▏   | 52/84 [28:08<09:52, 18.52s/it] 63%|██████▎   | 53/84 [28:11<07:04, 13.69s/it] 64%|██████▍   | 54/84 [29:53<20:06, 40.21s/it] 65%|██████▌   | 55/84 [30:35<19:40, 40.69s/it] 67%|██████▋   | 56/84 [30:58<16:31, 35.40s/it] 68%|██████▊   | 57/84 [31:06<12:12, 27.12s/it] 69%|██████▉   | 58/84 [31:15<09:26, 21.78s/it] 70%|███████   | 59/84 [31:18<06:43, 16.15s/it] 71%|███████▏  | 60/84 [31:20<04:42, 11.79s/it] 73%|███████▎  | 61/84 [31:41<05:38, 14.70s/it] 74%|███████▍  | 62/84 [33:16<14:12, 38.76s/it] 75%|███████▌  | 63/84 [33:19<09:46, 27.91s/it] 76%|███████▌  | 64/84 [33:42<08:52, 26.63s/it] 77%|███████▋  | 65/84 [33:49<06:32, 20.64s/it] 79%|███████▊  | 66/84 [33:58<05:08, 17.16s/it] 80%|███████▉  | 67/84 [34:00<03:33, 12.57s/it] 81%|████████  | 68/84 [34:15<03:33, 13.32s/it] 83%|████████▎ | 70/84 [34:46<03:22, 14.45s/it] 85%|████████▍ | 71/84 [34:48<02:26, 11.27s/it] 86%|████████▌ | 72/84 [35:13<02:57, 14.80s/it] 87%|████████▋ | 73/84 [35:15<02:05, 11.38s/it] 88%|████████▊ | 74/84 [36:19<04:21, 26.11s/it] 89%|████████▉ | 75/84 [36:35<03:29, 23.24s/it] 90%|█████████ | 76/84 [36:36<02:15, 16.88s/it] 92%|█████████▏| 77/84 [36:39<01:28, 12.63s/it] 93%|█████████▎| 78/84 [36:47<01:08, 11.45s/it] 94%|█████████▍| 79/84 [36:50<00:43,  8.80s/it] 95%|█████████▌| 80/84 [36:52<00:27,  6.80s/it] 96%|█████████▋| 81/84 [37:02<00:22,  7.66s/it] 98%|█████████▊| 82/84 [37:02<00:10,  5.45s/it] 99%|█████████▉| 83/84 [37:04<00:04,  4.45s/it]100%|██████████| 84/84 [41:49<00:00, 88.35s/it]100%|██████████| 84/84 [41:49<00:00, 29.87s/it]
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 2s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 2s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 4s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 8s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] InternalServerError: Error code: 524; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] InternalServerError: Error code: 524; retry in 2s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+{
+  "config": {
+    "dataset": "classeval",
+    "model": "gpt-6-luna",
+    "prompt": "direct",
+    "feedback": "raw",
+    "rounds": 5,
+    "init": "/home/ec2-user/cangjie/results/review/r0/gpt6l_ce_direct_r0.jsonl",
+    "strip_main": true,
+    "compile_only_feedback": false,
+    "all_tests": true,
+    "temperature": 0.3,
+    "limit": 0,
+    "ids": null,
+    "workers": 4,
+    "output": "/home/ec2-user/cangjie/results/revision/runs/gpt6l_ce_direct_raw_rep3.jsonl"
+  },
+  "n": 84,
+  "prompt_version": 2,
+  "model_resolved": "gpt-6-luna",
+  "temperature_used": [
+    0.3
+  ],
+  "served_models": [
+    "gpt-6-luna"
+  ],
+  "pass@1_by_round": [
+    23.81,
+    42.86,
+    48.81,
+    55.95,
+    55.95,
+    58.33
+  ],
+  "round0_compile_rate": 40.48,
+  "total_prompt_tokens": 848048,
+  "total_completion_tokens": 267462,
+  "errors": 0
+}

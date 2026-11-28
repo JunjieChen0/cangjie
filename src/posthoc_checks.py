@@ -8,10 +8,10 @@
    选型规则是这里事后写定的（原选型未成文，rewrite_hybrid_rerank 当时在三项指标上都最高）。
 3. hint 规则来源：规则在 HumanEval 全部 164 题的公开失败样本上挖掘，无法追溯到个别题；
    ClassEval 与 Original-30 不在挖掘范围内，列出这两个数据集上已有的 hint vs raw 比较作为留出集结果。
-4. 比较族划分对照：各族分别 Holm、G / A / R 合并 Holm、全部（含交互）合并 Holm 的显著数并列。
+4. 比较族划分对照：各族分别 Holm、G / A / R 合并 Holm、全部（含交互与族 B）合并 Holm 的显著数并列。
 5. 延迟：日志中没有逐次调用的时间，只在报告中说明（不计算）。
 
-须先运行 stage3_stats.py（含 --matrix original）与 review_stats.py：
+须先运行 stage3_stats.py（含 --matrix original）、review_stats.py 与 revision_stats.py：
   python src/posthoc_checks.py     # → results/stats/posthoc_checks.{md,json}
 """
 from __future__ import annotations
@@ -41,11 +41,12 @@ _R0_NAME = re.compile(r"^(.+?)_(he|ce|or)_(direct|syntax)_r0\.jsonl$")
 STARTS, ARMS = ("direct", "syntax"), ("hint", "raw")
 BASELINE = "bm25"
 SPLIT_SEED, N_SPLITS = 0, 1000
-FAMILY_ORDER = ("G", "A", "R", "I", "I-explore")
+FAMILY_ORDER = ("G", "A", "R", "B", "I", "I-explore")
 # hint 规则的来源（git log --follow src/repair_hints.py：只有初始提交，之后未改动）
 RULES_COMMIT = ("42665cc", "2026-11-16")
 ORIGINAL30_COMMIT = ("ba92a68", "2026-11-17")      # Original-30 数据集加入仓库的提交
 STATS_SOURCES = {"stage3": "stage3_stats.json", "original30": "original30_stats.json", "review": "review_stats.json"}
+REVISION_STATS = "revision_stats.json"              # 族 B（只用于第 4 节）
 
 
 # ---------------------------------------------------------------- 1. 天花板检验
@@ -219,10 +220,11 @@ def heldout_hint(stats: dict[str, dict]) -> list[dict]:
 
 
 # ---------------------------------------------------------------- 4. 比较族划分
-def family_table(comps: list[dict], inter: list[dict]) -> list[dict]:
-    """sig_within：族内 Holm；sig_gar：G / A / R 合并 Holm（review_stats 的 p_holm_all，交互族为 None）；
-    sig_all：全部比较与交互合并后做一次 Holm。"""
-    rows = comps + inter
+def family_table(comps: list[dict], inter: list[dict], b_rows: list[dict] = ()) -> list[dict]:
+    """sig_within：族内 Holm；sig_gar：G / A / R 合并 Holm（review_stats 的 p_holm_all，交互族为 None；
+    族 B 为它与 G / A / R 合并的 Holm，即 revision_stats 的 p_holm_merged）；sig_all：全部比较、交互与族 B 合并后做一次 Holm。"""
+    rows = comps + inter + [{"family": "B", "p": r["p"], "p_holm": r["p_holm"], "p_holm_all": r["p_holm_merged"]}
+                            for r in b_rows]
     p_all = holm([r["p"] for r in rows])
     out = []
     for fam in FAMILY_ORDER:
@@ -251,12 +253,15 @@ def run() -> dict:
     rows = load_retrieval()
     with open(os.path.join(EVAL, "report.json"), encoding="utf-8") as f:
         reproduced = RE.summarize(rows) == json.load(f)["summary"]
+    with open(os.path.join(OUT, REVISION_STATS), encoding="utf-8") as f:
+        family_b = json.load(f)["family_b"]
     return {"ceiling": ceiling_check(groups, load_r0(), stats["review"]["interaction"]),
             "rag2_split": {"reproduces_report": reproduced, "n_queries": len(rows), "seed": SPLIT_SEED,
                            "split_half": split_half(rows), "repeated": repeated_splits(rows)},
             "hint_provenance": {"rules_commit": RULES_COMMIT, "original30_commit": ORIGINAL30_COMMIT,
                                 "mining_pool": mining_pool(), "heldout": heldout_hint(stats)},
-            "families": family_table(stats["review"]["comparisons"], stats["review"]["interaction"])}
+            "families": family_table(stats["review"]["comparisons"], stats["review"]["interaction"],
+                                     family_b)}
 
 
 def _ceiling_md(rows: list[dict]) -> list[str]:
@@ -318,7 +323,8 @@ def _hint_md(res: dict) -> list[str]:
 def _family_md(rows: list[dict]) -> list[str]:
     L = ["## 4. 比较族划分对照", "",
          f"显著 = 校正后 p < {ALPHA}。族内：预先设定的划分（主结论口径）；G+A+R 合并：review_stats 中的敏感性口径；"
-         "全部合并：G / A / R 的全部比较与两个交互族一起做一次 Holm。族 B（调用预算）待修订实验完成后加入。", "",
+         "族 B（调用预算，revision_stats）一行的「G+A+R 合并」为它与 G / A / R 一起校正（修订方案第四节第 1 条）；"
+         "全部合并：G / A / R / B 的全部比较与两个交互族一起做一次 Holm。", "",
          "| 族 | 比较数 | 族内 Holm | G+A+R 合并 Holm | 全部合并 Holm |", "|---|---:|---:|---:|---:|"]
     L += [f"| {r['family']} | {r['n']} | {r['sig_within']} | {'—' if r['sig_gar'] is None else r['sig_gar']} | "
           f"{r['sig_all']} |" for r in rows]

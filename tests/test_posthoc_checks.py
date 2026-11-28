@@ -130,6 +130,16 @@ def test_family_table_counts_significance_under_each_partition():
     assert rows["I"]["sig_gar"] is None and rows["I"]["sig_all"] == 1
 
 
+def test_family_table_adds_family_b_with_merged_holm():
+    comps = [{"family": "G", "p": 0.03, "p_holm": 0.03, "p_holm_all": 0.03}]
+    b_rows = [{"p": 0.01, "p_holm": 0.02, "p_holm_merged": 0.06}, {"p": 0.5, "p_holm": 0.5, "p_holm_merged": 0.5}]
+    rows = {r["family"]: r for r in P.family_table(comps, [], b_rows)}
+    # 全部合并 Holm：0.01×3、0.03×2、0.5×1 → 0.03、0.06、0.5
+    assert rows["B"] == {"family": "B", "n": 2, "sig_within": 1, "sig_gar": 0, "sig_all": 1}
+    assert rows["G"]["sig_all"] == 0
+    assert [r["family"] for r in P.family_table(comps, [], b_rows)] == ["G", "B"]
+
+
 def test_heldout_hint_lists_only_hint_vs_raw_outside_humaneval_and_family_g_of_review():
     row = {"model": "m", "prompt": "direct", "a": "hint", "b": "raw", "n": 84, "diff": 5.0,
            "ci_lo": 1.0, "ci_hi": 9.0, "p_holm": 0.01}

@@ -26,9 +26,9 @@ SHORT = {"doubao-seed-2-0-mini-260428": "Doubao", "deepseek-v4-1-flash-261017": 
          "doubao-seed-2-1-lite-260915": "Doubao-2.1-lite", "u2-flash": "U2-Flash",
          "claude-haiku-5.5": "Claude-Haiku-5.5", "gpt-6-luna": "GPT-6-Luna", "minimax-m3.1-flash": "MiniMax-M3.1-Flash"}
 CATEGORIES = [("stage3", "第 3 阶段正式实验"), ("original30", "Original-30 正式实验"),
-              ("rounds10", "10 轮扩展"), ("review", "审稿后补充实验"), ("pilot", "预实验（pilot）"),
-              ("early", "早期探索（exp / ablation / try）")]
-FORMAL = ("stage3", "original30", "rounds10", "review")
+              ("rounds10", "10 轮扩展"), ("review", "审稿后补充实验"), ("revision", "投稿前修订实验"),
+              ("pilot", "预实验（pilot）"), ("early", "早期探索（exp / ablation / try）")]
+FORMAL = ("stage3", "original30", "rounds10", "review", "revision")
 
 
 def category(rel_dir: str) -> str:

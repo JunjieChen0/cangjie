@@ -1,0 +1,49 @@
+{
+  "config": {
+    "dataset": "classeval",
+    "model": "gpt-6-luna",
+    "prompt": "direct",
+    "feedback": "rag",
+    "rounds": 15,
+    "init": "/home/ec2-user/cangjie/results/review/r0/gpt6l_ce_direct_r0.jsonl",
+    "strip_main": true,
+    "compile_only_feedback": false,
+    "all_tests": true,
+    "temperature": 0.3,
+    "limit": 0,
+    "ids": null,
+    "workers": 4,
+    "output": "/home/ec2-user/cangjie/results/revision/runs/gpt6l_ce_direct_rag15_rep1.jsonl"
+  },
+  "n": 84,
+  "prompt_version": 2,
+  "model_resolved": "gpt-6-luna",
+  "temperature_used": [
+    0.3
+  ],
+  "served_models": [
+    "gpt-6-luna"
+  ],
+  "pass@1_by_round": [
+    25.0,
+    39.29,
+    52.38,
+    54.76,
+    55.95,
+    57.14,
+    59.52,
+    59.52,
+    61.9,
+    61.9,
+    61.9,
+    61.9,
+    61.9,
+    61.9,
+    61.9,
+    61.9
+  ],
+  "round0_compile_rate": 40.48,
+  "total_prompt_tokens": 7303502,
+  "total_completion_tokens": 593985,
+  "errors": 0
+}

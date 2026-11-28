@@ -1,0 +1,252 @@
+  0%|          | 0/84 [00:00<?, ?it/s]  1%|          | 1/84 [00:05<08:17,  6.00s/it]  2%|▏         | 2/84 [04:00<3:12:02, 140.51s/it]  4%|▎         | 3/84 [05:18<2:30:49, 111.72s/it]  5%|▍         | 4/84 [05:31<1:37:02, 72.79s/it]   6%|▌         | 5/84 [07:11<1:48:51, 82.67s/it]  7%|▋         | 6/84 [07:14<1:12:29, 55.76s/it]  8%|▊         | 7/84 [08:35<1:21:51, 63.79s/it] 10%|▉         | 8/84 [09:57<1:28:11, 69.62s/it] 11%|█         | 9/84 [10:00<1:01:14, 48.99s/it] 12%|█▏        | 10/84 [10:22<50:07, 40.65s/it]  13%|█▎        | 11/84 [10:27<35:50, 29.46s/it] 14%|█▍        | 12/84 [10:33<26:55, 22.44s/it] 15%|█▌        | 13/84 [10:35<19:23, 16.38s/it] 17%|█▋        | 14/84 [11:45<37:57, 32.53s/it] 18%|█▊        | 15/84 [12:24<39:34, 34.42s/it] 19%|█▉        | 16/84 [12:47<35:14, 31.10s/it] 20%|██        | 17/84 [18:22<2:16:40, 122.40s/it] 21%|██▏       | 18/84 [19:13<1:51:03, 100.96s/it] 23%|██▎       | 19/84 [19:19<1:18:23, 72.36s/it]  24%|██▍       | 20/84 [23:11<2:08:27, 120.43s/it] 25%|██▌       | 21/84 [23:12<1:28:42, 84.48s/it]  26%|██▌       | 22/84 [23:46<1:11:44, 69.43s/it] 27%|██▋       | 23/84 [27:15<1:53:08, 111.28s/it] 29%|██▊       | 24/84 [27:17<1:18:31, 78.52s/it]  30%|██▉       | 25/84 [30:19<1:47:37, 109.45s/it] 31%|███       | 26/84 [31:24<1:32:51, 96.06s/it]  32%|███▏      | 27/84 [33:05<1:32:45, 97.63s/it] 33%|███▎      | 28/84 [34:03<1:19:53, 85.61s/it] 35%|███▍      | 29/84 [34:17<58:44, 64.09s/it]   36%|███▌      | 30/84 [35:12<55:22, 61.53s/it] 37%|███▋      | 31/84 [42:41<2:37:01, 177.77s/it] 38%|███▊      | 32/84 [43:56<2:07:12, 146.78s/it] 39%|███▉      | 33/84 [43:58<1:27:51, 103.36s/it] 40%|████      | 34/84 [43:59<1:00:43, 72.88s/it]  42%|████▏     | 35/84 [44:02<42:13, 51.70s/it]   43%|████▎     | 36/84 [45:25<49:02, 61.30s/it] 44%|████▍     | 37/84 [45:50<39:27, 50.36s/it] 45%|████▌     | 38/84 [46:32<36:42, 47.88s/it] 46%|████▋     | 39/84 [52:31<1:45:48, 141.08s/it] 48%|████▊     | 40/84 [55:09<1:47:17, 146.31s/it] 49%|████▉     | 41/84 [56:25<1:29:38, 125.09s/it] 50%|█████     | 42/84 [59:22<1:38:29, 140.69s/it] 51%|█████     | 43/84 [1:02:43<1:48:31, 158.81s/it] 52%|█████▏    | 44/84 [1:02:46<1:14:37, 111.95s/it] 54%|█████▎    | 45/84 [1:02:50<51:41, 79.51s/it]    55%|█████▍    | 46/84 [1:07:32<1:29:00, 140.54s/it] 56%|█████▌    | 47/84 [1:08:32<1:11:39, 116.21s/it] 57%|█████▋    | 48/84 [1:10:22<1:08:34, 114.28s/it] 58%|█████▊    | 49/84 [1:14:08<1:26:14, 147.84s/it] 60%|█████▉    | 50/84 [1:14:09<58:50, 103.84s/it]  [llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 2s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 2s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 4s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 2s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 2s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 2s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 2s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 2s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 2s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 2s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 4s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 8s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for account, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] InternalServerError: Error code: 524; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 2s
+[llm] InternalServerError: Error code: 524; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] InternalServerError: Error code: 524; retry in 2s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 2s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s 61%|██████    | 51/84 [1:17:16<1:10:50, 128.80s/it] 62%|██████▏   | 52/84 [1:17:18<48:27, 90.86s/it]    63%|██████▎   | 53/84 [1:17:40<36:17, 70.23s/it] 64%|██████▍   | 54/84 [1:23:35<1:17:41, 155.39s/it] 65%|██████▌   | 55/84 [1:25:14<1:07:01, 138.67s/it] 67%|██████▋   | 56/84 [1:25:39<48:46, 104.51s/it]   68%|██████▊   | 57/84 [1:26:24<38:57, 86.58s/it]  69%|██████▉   | 58/84 [1:26:46<29:10, 67.34s/it] 70%|███████   | 59/84 [1:26:50<20:08, 48.34s/it] 71%|███████▏  | 60/84 [1:26:53<13:49, 34.58s/it] 73%|███████▎  | 61/84 [1:27:34<14:04, 36.70s/it] 74%|███████▍  | 62/84 [1:31:34<35:44, 97.49s/it] 75%|███████▌  | 63/84 [1:31:36<24:09, 69.03s/it] 76%|███████▌  | 64/84 [1:32:02<18:40, 56.01s/it] 77%|███████▋  | 65/84 [1:33:26<20:23, 64.40s/it] 79%|███████▊  | 66/84 [1:33:53<16:00, 53.34s/it] 80%|███████▉  | 67/84 [1:33:56<10:45, 37.98s/it] 81%|████████  | 68/84 [1:34:04<07:44, 29.06s/it] 82%|████████▏ | 69/84 [1:34:05<05:11, 20.79s/it] 83%|████████▎ | 70/84 [1:35:29<09:15, 39.71s/it] 85%|████████▍ | 71/84 [1:35:32<06:13, 28.76s/it] 86%|████████▌ | 72/84 [1:35:37<04:19, 21.60s/it] 87%|████████▋ | 73/84 [1:35:40<02:56, 16.05s/it] 88%|████████▊ | 74/84 [1:36:47<05:11, 31.12s/it] 89%|████████▉ | 75/84 [1:37:10<04:19, 28.81s/it] 90%|█████████ | 76/84 [1:37:13<02:47, 20.89s/it] 92%|█████████▏| 77/84 [1:37:18<01:54, 16.29s/it] 93%|█████████▎| 78/84 [1:37:32<01:33, 15.52s/it] 94%|█████████▍| 79/84 [1:37:44<01:12, 14.52s/it] 95%|█████████▌| 80/84 [1:37:49<00:46, 11.70s/it] 96%|█████████▋| 81/84 [1:37:55<00:29,  9.99s/it] 98%|█████████▊| 82/84 [1:43:02<03:18, 99.17s/it] 99%|█████████▉| 83/84 [1:44:45<01:40, 100.15s/it]100%|██████████| 84/84 [1:57:26<00:00, 298.54s/it]100%|██████████| 84/84 [1:57:26<00:00, 83.89s/it] 
+
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] InternalServerError: Error code: 524; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 2s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 2s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] InternalServerError: Error code: 524; retry in 4s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 8s
+[llm] InternalServerError: Error code: 524; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 2s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+[llm] RateLimitError: Error code: 429 - Concurrency limit exceeded for user, please retry later; retry in 1s
+{
+  "config": {
+    "dataset": "classeval",
+    "model": "gpt-6-luna",
+    "prompt": "direct",
+    "feedback": "rag",
+    "rounds": 15,
+    "init": "/home/ec2-user/cangjie/results/review/r0/gpt6l_ce_direct_r0.jsonl",
+    "strip_main": true,
+    "compile_only_feedback": false,
+    "all_tests": true,
+    "temperature": 0.3,
+    "limit": 0,
+    "ids": null,
+    "workers": 4,
+    "output": "/home/ec2-user/cangjie/results/revision/runs/gpt6l_ce_direct_rag15_rep2.jsonl"
+  },
+  "n": 84,
+  "prompt_version": 2,
+  "model_resolved": "gpt-6-luna",
+  "temperature_used": [
+    0.3
+  ],
+  "served_models": [
+    "gpt-6-luna"
+  ],
+  "pass@1_by_round": [
+    23.81,
+    42.86,
+    48.81,
+    54.76,
+    58.33,
+    59.52,
+    60.71,
+    61.9,
+    61.9,
+    61.9,
+    61.9,
+    63.1,
+    63.1,
+    63.1,
+    63.1,
+    63.1
+  ],
+  "round0_compile_rate": 40.48,
+  "total_prompt_tokens": 7067638,
+  "total_completion_tokens": 580343,
+  "errors": 1
+}
+[resume] 已完成 83/84 题，跳过
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:16<00:00, 16.69s/it]100%|██████████| 1/1 [00:16<00:00, 16.69s/it]
+[llm] InvalidURL: Invalid non-printable ASCII character in URL, '\r' at position 22.; retry in 1s
+[llm] InvalidURL: Invalid non-printable ASCII character in URL, '\r' at position 22.; retry in 2s
+[llm] InvalidURL: Invalid non-printable ASCII character in URL, '\r' at position 22.; retry in 4s
+[llm] InvalidURL: Invalid non-printable ASCII character in URL, '\r' at position 22.; retry in 8s
+{
+  "config": {
+    "dataset": "classeval",
+    "model": "gpt-6-luna",
+    "prompt": "direct",
+    "feedback": "rag",
+    "rounds": 15,
+    "init": "/home/ec2-user/cangjie/results/review/r0/gpt6l_ce_direct_r0.jsonl",
+    "strip_main": true,
+    "compile_only_feedback": false,
+    "all_tests": true,
+    "temperature": 0.3,
+    "limit": 0,
+    "ids": null,
+    "workers": 4,
+    "output": "/home/ec2-user/cangjie/results/revision/runs/gpt6l_ce_direct_rag15_rep2.jsonl"
+  },
+  "n": 84,
+  "prompt_version": 2,
+  "model_resolved": "gpt-6-luna",
+  "temperature_used": [
+    0.3
+  ],
+  "served_models": [
+    "gpt-6-luna"
+  ],
+  "pass@1_by_round": [
+    23.81,
+    42.86,
+    48.81,
+    54.76,
+    58.33,
+    59.52,
+    60.71,
+    61.9,
+    61.9,
+    61.9,
+    61.9,
+    63.1,
+    63.1,
+    63.1,
+    63.1,
+    63.1
+  ],
+  "round0_compile_rate": 40.48,
+  "total_prompt_tokens": 7067638,
+  "total_completion_tokens": 580343,
+  "errors": 1
+}
+[resume] 已完成 83/84 题，跳过
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [03:32<00:00, 212.04s/it]100%|██████████| 1/1 [03:32<00:00, 212.04s/it]
+{
+  "config": {
+    "dataset": "classeval",
+    "model": "gpt-6-luna",
+    "prompt": "direct",
+    "feedback": "rag",
+    "rounds": 15,
+    "init": "/home/ec2-user/cangjie/results/review/r0/gpt6l_ce_direct_r0.jsonl",
+    "strip_main": true,
+    "compile_only_feedback": false,
+    "all_tests": true,
+    "temperature": 0.3,
+    "limit": 0,
+    "ids": null,
+    "workers": 4,
+    "output": "/home/ec2-user/cangjie/results/revision/runs/gpt6l_ce_direct_rag15_rep2.jsonl"
+  },
+  "n": 84,
+  "prompt_version": 2,
+  "model_resolved": "gpt-6-luna",
+  "temperature_used": [
+    0.3
+  ],
+  "served_models": [
+    "gpt-6-luna"
+  ],
+  "pass@1_by_round": [
+    23.81,
+    42.86,
+    48.81,
+    54.76,
+    58.33,
+    59.52,
+    60.71,
+    61.9,
+    61.9,
+    61.9,
+    61.9,
+    63.1,
+    63.1,
+    63.1,
+    63.1,
+    63.1
+  ],
+  "round0_compile_rate": 40.48,
+  "total_prompt_tokens": 7229892,
+  "total_completion_tokens": 589741,
+  "errors": 0
+}

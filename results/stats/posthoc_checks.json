@@ -1030,6 +1030,13 @@
    "sig_all": 0
   },
   {
+   "family": "B",
+   "n": 12,
+   "sig_within": 3,
+   "sig_gar": 2,
+   "sig_all": 2
+  },
+  {
    "family": "I",
    "n": 21,
    "sig_within": 2,
