@@ -20,6 +20,18 @@ def test_run_cost_adds_shared_r0_to_mean_repair_cost():
     assert abs(F.run_cost({1: {"tokens": (1_000_000, 1_000_000)}}, (0, 0), "ds_v41f") - 10.0 / 6.67) < 1e-9
 
 
+def test_budget15_series_uses_main_analysis_rows_only():
+    summary = [{"model": "gpt6l", "feedback": "raw15", "source": "MyUSAPI", "curve_mean": [1.0, 2.0], "r5_mean": 2.0},
+               {"model": "gpt6l", "feedback": "raw", "source": "MyUSAPI", "curve_mean": [1.0], "r5_mean": 59.12},
+               {"model": "gpt6l", "feedback": "raw", "source": "AMR", "curve_mean": [1.0], "r5_mean": 59.52},
+               {"model": "ds_v41f", "feedback": "agent15", "source": "", "curve_mean": [3.0], "r5_mean": 3.0},
+               {"model": "kimik31p", "feedback": "raw15", "source": "", "curve_mean": [9.0], "r5_mean": 9.0}]
+    out = F.budget15_series(summary)
+    assert set(out) == {"doubao21l", "ds_v41f", "gpt6l"}
+    assert out["gpt6l"] == {"curves": {"raw15": [1.0, 2.0]}, "endpoints": {"raw": 59.12}}
+    assert out["ds_v41f"]["curves"] == {"agent15": [3.0]}
+
+
 def test_merge_small_categories_into_other():
     cats = {str(i): "foreign_syntax" for i in range(10)} | {"a": "timeout", "b": "test_failure"}
     out = F.merge_small_categories(cats)

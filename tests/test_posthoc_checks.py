@@ -130,6 +130,22 @@ def test_family_table_counts_significance_under_each_partition():
     assert rows["I"]["sig_gar"] is None and rows["I"]["sig_all"] == 1
 
 
+def test_agent_search_summary_counts_only_task_runs_that_entered_repair():
+    s, sub = {"round": 1, "action": "search"}, {"round": 1, "action": "submit"}
+    data = {("m", "ce", "direct", "agent"): {"1": {"rounds_used": 0, "history": [{"round": 0}]},          # 第 0 轮通过：不计
+                                             "2": {"rounds_used": 2, "history": [{"round": 0}, s, sub]},
+                                             "3": {"rounds_used": 1, "history": [{"round": 0}, sub]}},
+            ("m", "he", "direct", "agent"): {"1": {"rounds_used": 1, "history": [{"round": 0}, s, s, sub]}},
+            ("m", "or", "direct", "agent"): {"1": {"rounds_used": 1, "history": [{"round": 0}, sub]}}}
+    data |= {(m, ds, p, "agent15"): v for (m, ds, p, _), v in data.items()}
+    out = P.agent_search_summary({k: {1: {}} for k in data}, read=lambda k, rep: data[k])
+    a = out["agent"]
+    assert a["all"] == {"task_runs": 4, "searches_per_run": 0.75, "pct_any_search": 50.0, "mean_steps": 1.75}
+    assert a["ce"]["task_runs"] == 2 and a["ce"]["pct_any_search"] == 50.0
+    assert a["n_configs"] == 3 and a["equal_weight"]["pct_any_search"] == 50.0     # (50 + 100 + 0) / 3
+    assert a["pct_any_search_range"] == [0.0, 100.0]
+
+
 def test_family_table_adds_family_b_with_merged_holm():
     comps = [{"family": "G", "p": 0.03, "p_holm": 0.03, "p_holm_all": 0.03}]
     b_rows = [{"p": 0.01, "p_holm": 0.02, "p_holm_merged": 0.06}, {"p": 0.5, "p_holm": 0.5, "p_holm_merged": 0.5}]

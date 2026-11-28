@@ -3,8 +3,11 @@
 2. fig2_cost_pareto.png            — 每次完整运行的成本（美元）vs R5 通过率（HumanEval / ClassEval）
 3. fig3_error_repair.png           — Doubao HumanEval direct：按第 0 轮错误类别的修复成功率
 4. fig4_rounds_curve_classeval.png — ClassEval（全部测试口径）：0–5 轮 Pass@1
+5. budget15_curves.{png,pdf}       — 修订实验族 B：三个模型 ClassEval direct 的 raw15 / rag15 / agent15 第 0–15 次调用曲线，
+                                     空心标记为 5 次调用的 raw、rag 终点（数据取自 results/stats/revision_stats.json）
 
-数据来自 results/stage3/（与 stage3_stats.py 同一筛选口径：完整且 errors = 0，Kimi 超时按失败计）。
+1–4 的数据来自 results/stage3/（与 stage3_stats.py 同一筛选口径：完整且 errors = 0，Kimi 超时按失败计）；
+5 须先运行 revision_stats.py。
 用法：python src/plot_figures.py
 """
 from __future__ import annotations
@@ -195,6 +198,57 @@ def plot_error_repair(groups):
     plt.close(fig)
 
 
+BUDGET_MODELS = (("doubao21l", "Doubao-Seed-2.1-lite"), ("ds_v41f", "DeepSeek-V4.1-Flash"),
+                 ("gpt6l", "GPT-6-Luna (MyUSAPI)"))
+BUDGET_ARMS = {"raw15": ("-", "o", "#1f77b4"), "rag15": ("--", "s", "#d95f02"), "agent15": ("-.", "^", "#1b7f5f")}
+BUDGET_ENDPOINTS = {"raw": BUDGET_ARMS["raw15"], "rag": BUDGET_ARMS["rag15"]}
+REVISION_STATS = os.path.join(ROOT, "results", "stats", "revision_stats.json")
+
+
+def budget15_series(summary: list[dict]) -> dict[str, dict]:
+    """{模型: {"curves": {raw15 / rag15 / agent15: 逐轮平均}, "endpoints": {raw / rag: 5 次调用终点}}}。
+    只用族 B 主分析的组（GPT-6-Luna 为 MyUSAPI，即 revision_stats summary 中 source 不是 AMR 的行）。"""
+    out = {m: {"curves": {}, "endpoints": {}} for m, _ in BUDGET_MODELS}
+    for s in summary:
+        if s["model"] not in out or s.get("source") == "AMR":
+            continue
+        if s["feedback"] in BUDGET_ARMS:
+            out[s["model"]]["curves"][s["feedback"]] = s["curve_mean"]
+        elif s["feedback"] in BUDGET_ENDPOINTS:
+            out[s["model"]]["endpoints"][s["feedback"]] = s["r5_mean"]
+    return out
+
+
+def plot_budget15(path: str = REVISION_STATS):
+    with open(path, encoding="utf-8") as f:
+        series = budget15_series(json.load(f)["summary"])
+    fig, axes = plt.subplots(1, 3, figsize=(12, 4.2), sharey=True)
+    for ax, (model, name), letter in zip(axes, BUDGET_MODELS, "abc"):
+        ax.axvline(5, color="#bbbbbb", linewidth=1)
+        for arm, (ls, mk, col) in BUDGET_ARMS.items():
+            ys = series[model]["curves"][arm]
+            ax.plot(range(len(ys)), ys, linestyle=ls, marker=mk, color=col, linewidth=1.8, markersize=5,
+                    markevery=5, label=arm)
+        for arm, (_, mk, col) in BUDGET_ENDPOINTS.items():
+            ax.plot([5], [series[model]["endpoints"][arm]], marker=mk, markersize=10, markerfacecolor="none",
+                    markeredgecolor=col, markeredgewidth=1.6, linestyle="")
+        ax.set_title(f"({letter}) {name}", fontsize=11)
+        ax.set_xticks(range(0, 16, 5))
+        ax.set_xlim(-0.3, 15.3)
+        ax.set_ylim(0, 100)
+        ax.grid(True, axis="y", alpha=0.35)
+    axes[0].set_ylabel("Cumulative pass rate (%)")
+    fig.supxlabel("Repair-model calls after round 0", fontsize=10.5)
+    handles = [Line2D([], [], linestyle=ls, marker=mk, color=col, label=arm) for arm, (ls, mk, col) in BUDGET_ARMS.items()]
+    handles.append(Line2D([], [], marker="o", markerfacecolor="none", markeredgecolor="#444444", linestyle="",
+                          markersize=9, label="Five-call endpoints (raw, rag)"))
+    fig.legend(handles=handles, loc="upper center", ncol=4, fontsize=9.5, frameon=False)
+    fig.tight_layout(rect=(0, 0, 1, 0.92))
+    fig.savefig(os.path.join(OUT_DIR, "budget15_curves.png"), dpi=200)
+    fig.savefig(os.path.join(OUT_DIR, "budget15_curves.pdf"), metadata={"CreationDate": None, "ModDate": None})
+    plt.close(fig)
+
+
 def main():
     os.makedirs(OUT_DIR, exist_ok=True)
     groups = load_groups(BASE)
@@ -202,6 +256,7 @@ def main():
     plot_ce_curves(groups)
     plot_cost(groups)
     plot_error_repair(groups)
+    plot_budget15()
     print(f"Figures saved to {OUT_DIR}")
 
 

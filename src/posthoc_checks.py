@@ -237,6 +237,56 @@ def family_table(comps: list[dict], inter: list[dict], b_rows: list[dict] = ()) 
     return out
 
 
+# ---------------------------------------------------------------- 6. Agent 检索行为（进入修复的题次）
+def _search_stats(runs: list[tuple[int, int]]) -> dict:
+    """runs：每个题次的 (检索次数, 第 0 轮之后的步数)。"""
+    n = len(runs)
+    return {"task_runs": n, "searches_per_run": sum(s for s, _ in runs) / n,
+            "pct_any_search": 100 * sum(s > 0 for s, _ in runs) / n, "mean_steps": sum(t for _, t in runs) / n}
+
+
+def agent_search_summary(groups: dict[tuple, dict], read=_read_rep) -> dict:
+    """agent / agent15 中实际进入修复（rounds_used ≥ 1）的题次：按数据集合并、按配置等权平均，以及各配置检索比例的范围。
+    含第 0 轮分裂、只作描述的 GLM ClassEval syntax agent15（R0_SPLIT）。"""
+    out = {}
+    for arm in ("agent", "agent15"):
+        per_cfg: dict[tuple, list[tuple[int, int]]] = {}
+        for k in sorted(x for x in groups if x[3] == arm):
+            runs = []
+            for rep in sorted(groups[k]):
+                for r in read(k, rep).values():
+                    if r.get("rounds_used", 0) < 1:
+                        continue
+                    steps = [h for h in r.get("history") or [] if str(h.get("round")) != "0"]
+                    runs.append((sum(h.get("action") == "search" for h in steps), len(steps)))
+            per_cfg[k] = runs
+        cfg = [_search_stats(v) for v in per_cfg.values() if v]
+        out[arm] = {"all": _search_stats([x for v in per_cfg.values() for x in v]),
+                    **{ds: _search_stats([x for k, v in per_cfg.items() if k[1] == ds for x in v]) for ds in ("he", "ce", "or")},
+                    "n_configs": len(cfg),
+                    "equal_weight": {"searches_per_run": st.mean(c["searches_per_run"] for c in cfg),
+                                     "pct_any_search": st.mean(c["pct_any_search"] for c in cfg)},
+                    "pct_any_search_range": [min(c["pct_any_search"] for c in cfg), max(c["pct_any_search"] for c in cfg)]}
+    return out
+
+
+def _agent_search_md(res: dict) -> list[str]:
+    L = ["## 6. Agent 检索行为（进入修复的题次，描述性）", "",
+         "只计实际进入修复（rounds_used ≥ 1）的题次；步数为第 0 轮之后记录的动作数。含只作描述的 GLM ClassEval syntax agent15。", "",
+         "| 数据集 | 5 步：题次 | 每题检索次数 | 至少检索一次 (%) | 平均步数 | 15 步：题次 | 每题检索次数 | 至少检索一次 (%) | 平均步数 |",
+         "|---|---:|---:|---:|---:|---:|---:|---:|---:|"]
+    for ds, name in (("all", "全部"), ("he", "HumanEval"), ("ce", "ClassEval"), ("or", "Original-30")):
+        cells = [f"{s['task_runs']:,} | {s['searches_per_run']:.2f} | {s['pct_any_search']:.1f} | {s['mean_steps']:.2f}"
+                 for s in (res["agent"][ds], res["agent15"][ds])]
+        L.append(f"| {name} | " + " | ".join(cells) + " |")
+    for arm, label in (("agent", "5 步"), ("agent15", "15 步")):
+        a = res[arm]
+        lo, hi = a["pct_any_search_range"]
+        L.append(f"\n{label}：{a['n_configs']} 个配置等权平均为每题检索 {a['equal_weight']['searches_per_run']:.2f} 次、"
+                 f"至少检索一次 {a['equal_weight']['pct_any_search']:.1f}%；各配置至少检索一次的比例 {lo:.1f}%–{hi:.1f}%。")
+    return L + [""]
+
+
 # ---------------------------------------------------------------- 主流程
 def _load_stats() -> dict[str, dict]:
     out = {}
@@ -261,7 +311,8 @@ def run() -> dict:
             "hint_provenance": {"rules_commit": RULES_COMMIT, "original30_commit": ORIGINAL30_COMMIT,
                                 "mining_pool": mining_pool(), "heldout": heldout_hint(stats)},
             "families": family_table(stats["review"]["comparisons"], stats["review"]["interaction"],
-                                     family_b)}
+                                     family_b),
+            "agent_search": agent_search_summary(groups)}
 
 
 def _ceiling_md(rows: list[dict]) -> list[str]:
@@ -343,7 +394,7 @@ def write_markdown(res: dict, path: str) -> None:
          "对应 docs/修订实验方案.md 第八节。主结果都已看过，以下全部为事后 / 探索性分析，不改变任何预先设定的判定；"
          "只读结果文件，不调用模型。", ""]
     L += _ceiling_md(res["ceiling"]) + _rag2_md(res["rag2_split"]) + _hint_md(res["hint_provenance"])
-    L += _family_md(res["families"]) + LATENCY_MD
+    L += _family_md(res["families"]) + LATENCY_MD + _agent_search_md(res["agent_search"])
     with open(path, "w", encoding="utf-8") as f:
         f.write("\n".join(L))
 
