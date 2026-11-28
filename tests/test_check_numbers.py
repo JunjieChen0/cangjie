@@ -39,6 +39,14 @@ def test_unknown_numbers_reported_with_line_number():
     assert C.check_text(text, known) == [(1, "+2.03"), (2, "51.63 ± 1.87"), (3, "0.4851")]
 
 
+def test_nested_rows_with_ci_are_known():
+    known = C.known_values([{"family_b": [{"diff": 1.19, "ci_lo": -3.57, "ci_hi": 6.75, "p": 0.77243, "p_holm_merged": 0.03579}],
+                             "primary": {"diff_pp": 4.41, "ci_lo": -1.37, "ci_hi": 11.61},
+                             "ceiling": [{"interaction": 6.88, "ci_lo": 1.06, "ci_hi": 13.23, "p_holm": 0.93021}]}])
+    assert C.check_text("+1.19 [-3.57, +6.75] p = 0.7724，合并 0.0358；+4.41 [-1.37, +11.61]；+6.88，0.9302", known) == []
+    assert C.check_text("+1.20", known) == [(1, "+1.20")]
+
+
 def test_dollar_amounts_checked_against_token_cost():
     known = C.known_values([{"token_cost": [{"usd": 139.3}, {"usd": 1234.56}],
                              "usd_prices": {"m": {"input": 0.1, "output": 0.4}}}])

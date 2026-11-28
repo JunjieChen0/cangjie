@@ -45,10 +45,22 @@ def known_values(stats: list[dict]) -> dict[str, set]:
                      if x is not None)
         for v in s.get("holm_variants", []):
             p.update(round(x, 4) for x in (v.get("p_holm_informative"), v.get("p_holm_by_type")) if x is not None)
+        for r in _ci_rows(s):          # 其余带 CI 的结果：族 B 与敏感性分析、留出测试、天花板检验等
+            signed.update(round(r[k], 2) for k in ("diff", "diff_pp", "interaction", "ci_lo", "ci_hi") if k in r)
+            p.update(round(r[k], 4) for k in ("p", "p_holm", "p_holm_all", "p_holm_merged") if r.get(k) is not None)
         usd.update(round(r["usd"], 2) for r in s.get("token_cost", []))          # token_cost_stats.json
         usd.update(round(v[k], 2) for v in s.get("usd_prices", {}).values() for k in ("input", "output"))
         p.update(round(v[k], 4) for v in s.get("usd_prices", {}).values() for k in ("input", "output"))  # 4 位小数单价
     return {"signed": signed, "mean_sd": mean_sd, "p": p, "usd": usd}
+
+
+def _ci_rows(obj) -> list[dict]:
+    """递归找出所有带 ci_lo 或 p_holm 字段的字典（含嵌套在列表、字典中的）。"""
+    if isinstance(obj, list):
+        return [r for x in obj for r in _ci_rows(x)]
+    if not isinstance(obj, dict):
+        return []
+    return ([obj] if "ci_lo" in obj or "p_holm" in obj else []) + [r for v in obj.values() for r in _ci_rows(v)]
 
 
 def check_text(text: str, known: dict[str, set]) -> list[tuple[int, str]]:
@@ -76,9 +88,10 @@ def check_text(text: str, known: dict[str, set]) -> list[tuple[int, str]]:
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("docs", nargs="+", help="要检查的文档（.md / .tex / .txt）")
-    ap.add_argument("--stats", nargs="*", help="统计 json（默认 results/stats/*_stats.json）")
+    ap.add_argument("--stats", nargs="*", help="统计 json（默认 results/stats/*_stats.json 与 posthoc_checks.json）")
     args = ap.parse_args()
-    paths = args.stats or sorted(glob.glob(os.path.join(ROOT, "results", "stats", "*_stats.json")))
+    paths = args.stats or (sorted(glob.glob(os.path.join(ROOT, "results", "stats", "*_stats.json")))
+                           + [os.path.join(ROOT, "results", "stats", "posthoc_checks.json")])
     stats = []
     for p in paths:
         with open(p, encoding="utf-8") as f:
