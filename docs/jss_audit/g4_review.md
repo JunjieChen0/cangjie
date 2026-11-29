@@ -14,6 +14,7 @@
 | 补充材料数据文件 | 25 个与仓库冻结输出内容一致（9 个逐字节相同，16 个仅换行符 CRLF/LF 不同） |
 | C1 / C2 一位小数数字（脚本不覆盖） | 人工逐项核对一致 |
 | Highlights | 5 条，71–80 字符（Elsevier 上限 85），数字与正文一致 |
+| 回放主图 | 已按制图指南生成并编译进构建副本（第四节第 3 条） |
 | 证据矩阵 X 项 | 第 12 条（日期、时区）已改；第 11 条（操作系统）基本已改，但有一处措辞和一处遗漏（第四节第 1 条） |
 
 编译说明：本机 MiKTeX 缺 `collectbox`（`adjustbox` 的依赖），核查时在构建副本中用一个只实现 `max width` 的替身 `adjustbox.sty` 编译，作者源码未改。正式编译（TeX Live 或完整 MiKTeX）不受影响，但最终 PDF 的表格缩放需在完整环境中再看一遍。
@@ -46,9 +47,13 @@
    - “A separate classification by summary path identifies approximately 247 Windows runs”不准确：247 是精确值，由“只有 Windows 痕迹的 217 组 + 无痕迹的 132 组中按 summary 路径判定为 Windows 的 30 组”合成；对应的全程 Linux 为 811 组（709 + 102），合计 247 + 7 + 811 = 1,065（审计报告 §八）。建议直接给出 247 / 7 / 811。
    - 第 222、710 行只写了跨系统格子 17/54（新运行内），没有写完整配对矩阵的 19/54（加入复用的 Doubao-Seed-2.0-mini ClassEval `direct` / `syntax` 基线后）。证据矩阵第三节第 3 条要求两个口径都保留。
 2. **页脚**：`\ps@pprintTitle` 被改成 “JSS working draft for internal review”，投稿前须删除这段重定义，恢复 elsarticle 默认首页页脚。
-3. **回放主图未加入**：`figures/cost_replay_main.pdf` 不存在，正文对应图注和引用目前被 `\IfFileExists` 跳过；制图规格见 `attachments/Cost_Replay_Figure_Guide.md`。
-4. **投稿信**：方括号内的投稿资格声明待通讯作者填写；复现包 DOI 目前指向 v1.4（24640761），若 G5 发布 v1.5，需同步更新投稿信与 Data availability。
-5. **交付文件署名**：`README.md`、补充材料 `README.md` 和 `Cost_Replay_Figure_Guide.md` 末尾带有制作工具署名，`main.tex` 第 814 行注释也有相关记录。这些属于 AI 使用披露范畴，由第一作者决定如何处理，本报告不作建议。
+3. **回放主图**：源码包未含 `figures/cost_replay_main.pdf`。已按 `attachments/Cost_Replay_Figure_Guide.md` 生成（`src/plot_figures.py` 的 `plot_cost_replay`，输出 `results/figures/cost_replay_main.pdf`，并接入离线复现）；出图前按指南 §3.3–3.4 做一致性检查，并核对网格 SHA-256。放入构建副本后编译通过（77 页，未定义引用 0、Overfull 0），图为 Figure 5，字体为嵌入的 TrueType 子集。需写作作者处理：
+   - 图注写 “† marks the … agent arms”，而图中 † 标在 Doubao / DeepSeek 两列的面板标题上，应改为“面板标题中的 † 表示该列 `agent15` 与固定臂来自不同结果目录”。
+   - 在 review 版式下图浮动到第 44 页，离 C2 正文较远，可调整浮动位置或在小节末加 `\FloatBarrier`。
+   - 指南 §7 建议的补充差值图已一并生成（`results/figures/cost_replay_diff.pdf`），是否放入 S30 由写作作者决定。
+4. **段落标题双句号**：21 个 `\paragraph{…}` 标题以句号结尾，elsarticle 会再补一个句号，PDF 中出现 24 处 “..”（如 “Pre-submission follow-up..”）。删去 `\paragraph{}` 内末尾的句号即可。
+5. **投稿信**：方括号内的投稿资格声明待通讯作者填写；复现包 DOI 目前指向 v1.4（24640761），若 G5 发布 v1.5，需同步更新投稿信与 Data availability。
+6. **交付文件署名**：`README.md`、补充材料 `README.md` 和 `Cost_Replay_Figure_Guide.md` 末尾带有制作工具署名，`main.tex` 第 814 行注释也有相关记录。这些属于 AI 使用披露范畴，由第一作者决定如何处理，本报告不作建议。
 
 ## 五、已确认满足的证据矩阵要求
 

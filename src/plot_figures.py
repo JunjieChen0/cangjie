@@ -5,13 +5,17 @@
 4. fig4_rounds_curve_classeval.png — ClassEval（全部测试口径）：0–5 轮 Pass@1
 5. budget15_curves.{png,pdf}       — 修订实验族 B：三个模型 ClassEval direct 的 raw15 / rag15 / agent15 第 0–15 次调用曲线，
                                      空心标记为 5 次调用的 raw、rag 终点（数据取自 results/stats/revision_stats.json）
+6. cost_replay_main.{png,pdf}      — C2 等成本回放主图：三个模型 ClassEval direct 的 raw15 / rag15 / agent15 累计通过率
+                                     随修复成本（tokens / 列表价 USD）变化，竖线为 B*
+7. cost_replay_diff.{png,pdf}      — 补充差值图：agent15 减 raw15 / rag15，阴影为未校正的按题 bootstrap 95% 区间
 
 1–4 的数据来自 results/stage3/（与 stage3_stats.py 同一筛选口径：完整且 errors = 0，Kimi 超时按失败计）；
-5 须先运行 revision_stats.py。
+5 须先运行 revision_stats.py；6–7 须先运行 cost_replay_analysis.py analyze。
 用法：python src/plot_figures.py
 """
 from __future__ import annotations
 
+import hashlib
 import json
 import os
 import statistics as st
@@ -249,6 +253,113 @@ def plot_budget15(path: str = REVISION_STATS):
     plt.close(fig)
 
 
+REPLAY_STATS = os.path.join(ROOT, "results", "stats", "cost_replay_stats.json")
+REPLAY_GRID = os.path.join(ROOT, "results", "stats", "derived_v15", "cost_grid.json")
+REPLAY_GRID_SHA256 = "504a760273f5a8c408d04ff427ef23f1dad7dc0a332c6cee71f0fbe8f09c24e3"   # 协议冻结值
+REPLAY_UNITS = (("main:doubao21l_ce_direct", "Doubao-Seed-2.1-lite$^\\dagger$"),
+                ("main:ds_v41f_ce_direct", "DeepSeek-V4.1-Flash$^\\dagger$"),
+                ("main:gpt6l_ce_direct", "GPT-6-Luna (MyUSAPI)"))
+REPLAY_METRICS = (("tokens", "Repair-only tokens per task"), ("usd", "Repair-only list-price USD per task"))
+REPLAY_ARMS = {"raw15": ("o", "#0072B2"), "rag15": ("s", "#E69F00"), "agent15": ("^", "#009E73")}  # Okabe–Ito
+REPLAY_DIFFS = {"agent15-raw15": ("o", "#CC79A7"), "agent15-rag15": ("s", "#56B4E9")}
+MM = 1 / 25.4
+
+
+def cost_replay_series(replay: dict, grid: dict, unit: str, metric: str, n_points: int = 18) -> dict:
+    """按制图指南 §3.3–3.4 取一个面板的三臂曲线、差值与 B*，并做一致性检查；不一致即报错，不出图。"""
+    pairs = replay[unit]["pairs"]
+    ar, ag, rr = (pairs[k][metric] for k in ("agent15-raw15", "agent15-rag15", "rag15-raw15"))
+    points, b_star = ar["points"], grid[unit][metric]["b_star"]
+    arms = {"raw15": ar["p_b"], "rag15": ag["p_b"], "agent15": ar["p_a"]}
+    checks = {"三对格点相同": ar["points"] == ag["points"] == rr["points"],
+              f"格点数为 {n_points}": len(points) == n_points,
+              "rag15 两处取值一致": ag["p_b"] == rr["p_a"],
+              "B* 在格点上且与 b_star_index 一致": b_star in points and points.index(b_star) == ar["b_star_index"],
+              "曲线单调不减": all(a <= b for ys in arms.values() for a, b in zip(ys, ys[1:]))}
+    failed = [k for k, ok in checks.items() if not ok]
+    if failed:
+        raise ValueError(f"{unit} {metric}：{'；'.join(failed)} 不成立")
+    return {"points": points, "b_star": b_star, "arms": arms,
+            "diff": {k: (pairs[k][metric]["diff"], pairs[k][metric]["ci_lo"], pairs[k][metric]["ci_hi"])
+                     for k in REPLAY_DIFFS}}
+
+
+def _replay_axes(ax, s, metric):
+    ax.set_xscale("log")
+    ax.axvline(s["b_star"], color="#888888", linestyle=(0, (3, 2)), linewidth=0.7, zorder=1)
+    ax.text(s["b_star"], 0.98, "B*", transform=ax.get_xaxis_transform(), rotation=90, ha="right", va="top",
+            fontsize=6.5, color="#555555")
+    fmt = (lambda x, _: f"{x / 1e6:g}M" if x >= 1e6 else f"{x / 1000:g}k") if metric == "tokens" else (lambda x, _: f"{x:g}")
+    ax.xaxis.set_major_locator(LogLocator(base=10))
+    ax.xaxis.set_major_formatter(FuncFormatter(fmt))
+    ax.xaxis.set_minor_formatter(NullFormatter())
+    ax.tick_params(labelsize=7)
+    ax.grid(True, axis="y", alpha=0.3, linewidth=0.5)
+
+
+def _replay_figure(replay, grid, draw, ylabel, legend):
+    """3 列（模型）× 2 行（tokens / USD）；y 轴六面板共用，x 轴各面板按数据。"""
+    fig, axes = plt.subplots(2, 3, figsize=(145 * MM, 105 * MM), sharey=True)
+    for r, (metric, xlabel) in enumerate(REPLAY_METRICS):
+        for c, (unit, name) in enumerate(REPLAY_UNITS):
+            ax, s = axes[r][c], cost_replay_series(replay, grid, unit, metric)
+            _replay_axes(ax, s, metric)
+            draw(ax, s)
+            ax.set_title(f"({'abcdef'[r * 3 + c]}) {name}", fontsize=8)
+        axes[r][1].set_xlabel(f"{xlabel} (log scale)", fontsize=8)
+        axes[r][0].set_ylabel(ylabel, fontsize=8)
+    fig.legend(handles=legend, loc="upper center", ncol=len(legend), fontsize=7.5, frameon=False)
+    fig.tight_layout(rect=(0, 0, 1, 0.94), h_pad=0.8, w_pad=0.6)
+    return fig
+
+
+def _save_vector(fig, stem):
+    fig.savefig(os.path.join(OUT_DIR, f"{stem}.png"), dpi=300)
+    fig.savefig(os.path.join(OUT_DIR, f"{stem}.pdf"), metadata={"CreationDate": None, "ModDate": None})
+    plt.close(fig)
+
+
+def plot_cost_replay(stats_path: str = REPLAY_STATS, grid_path: str = REPLAY_GRID):
+    """C2 等成本回放：主图（三臂累计通过率）与补充差值图（agent15 减固定臂，未校正的按题 bootstrap 区间）。
+    规格见 G4 源码包 attachments/Cost_Replay_Figure_Guide.md；网格须与冻结 SHA-256 一致（换行统一为 LF 后计算）。"""
+    with open(grid_path, "rb") as f:
+        raw = f.read()
+    if hashlib.sha256(raw.replace(b"\r\n", b"\n")).hexdigest() != REPLAY_GRID_SHA256:
+        raise SystemExit(f"{grid_path} 与冻结网格的 SHA-256 不一致，停止出图")
+    grid = json.loads(raw)
+    with open(stats_path, encoding="utf-8") as f:
+        replay = json.load(f)
+    widest = max(abs(v) for unit, _ in REPLAY_UNITS for m, _ in REPLAY_METRICS for k in REPLAY_DIFFS
+                 for v in replay[unit]["pairs"][k][m]["ci_lo"] + replay[unit]["pairs"][k][m]["ci_hi"])
+    diff_lim = 10 * (int(widest // 10) + 1)          # 以 0 为中心对称，六面板共用
+
+    def draw_main(ax, s):
+        for arm, (mk, col) in REPLAY_ARMS.items():
+            ax.plot(s["points"], s["arms"][arm], color=col, marker=mk, linestyle="-", linewidth=1.3,
+                    markersize=3.2, markevery=2, zorder=3)
+        ax.set_ylim(0, 100)
+        ax.set_yticks(range(0, 101, 20))
+
+    def draw_diff(ax, s):
+        ax.axhline(0, color="black", linewidth=0.8, zorder=2)
+        for k, (mk, col) in REPLAY_DIFFS.items():
+            d, lo, hi = s["diff"][k]
+            ax.fill_between(s["points"], lo, hi, color=col, alpha=0.18, linewidth=0, zorder=1)
+            ax.plot(s["points"], d, color=col, marker=mk, linestyle="-", linewidth=1.2, markersize=3,
+                    markevery=2, zorder=3)
+        ax.set_ylim(-diff_lim, diff_lim)
+
+    def legend(spec, label):
+        return [Line2D([], [], color=col, marker=mk, linestyle="-", markersize=3.5, label=label(k))
+                for k, (mk, col) in spec.items()]
+
+    with plt.rc_context({"pdf.fonttype": 42}):       # TrueType 嵌入，便于期刊排版
+        _save_vector(_replay_figure(replay, grid, draw_main, "Cumulative pass rate (%)",
+                                    legend(REPLAY_ARMS, str)), "cost_replay_main")
+        _save_vector(_replay_figure(replay, grid, draw_diff, "Difference (percentage points)",
+                                    legend(REPLAY_DIFFS, lambda k: k.replace("-", " − "))), "cost_replay_diff")
+
+
 def main():
     os.makedirs(OUT_DIR, exist_ok=True)
     groups = load_groups(BASE)
@@ -257,6 +368,7 @@ def main():
     plot_cost(groups)
     plot_error_repair(groups)
     plot_budget15()
+    plot_cost_replay()
     print(f"Figures saved to {OUT_DIR}")
 
 
