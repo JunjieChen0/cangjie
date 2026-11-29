@@ -104,9 +104,22 @@ ClassEval 35 的第 4 个测试在空闲状态下也要运行约 7 秒，离 10 
 
 判定依据是每一行反馈里的执行痕迹：Linux 的报错路径是 `/tmp/cj_…`；Windows 是 `\Temp\cj_…`，或者 ClassEval 48 报 `gethostname` 不可访问。
 
-- 1,065 组新跑的组中：全程在 Windows 的 217 组，同一组内两种系统都有的 7 组，在 Linux 的 709 组，没有可判断痕迹的 132 组。
-- 按 summary 路径统计，Windows 上的约 247 组，分布在两台 Windows 主机上。
-- 54 个格子中有 17 个各组之间操作系统不同，不止稿件所说的 Kimi ClassEval `direct`。
+- 1,065 组新跑的组按执行系统分为三类（第二次核查精确分解）：
+  - **全程 Windows 247 组**：WIN-B 131 组、WIN-A 116 组。这一数字由两部分合成：反馈里只有 Windows 痕迹的 217 组，加上无栈痕迹的 132 组中按 summary 路径判定为 Windows 的 30 组。
+  - **组内跨 Windows / Linux 续跑 7 组**：Windows 上的断点在 Linux 上续跑完成。分别是：
+    - `doubao_mini_he_direct_agent15_rep3`
+    - `ds_v41f_ce_direct_agent15_rep3`
+    - `ds_v41f_ce_syntax_rag_rep2` / `rep3`
+    - `kimik31p_ce_direct_blind_rep1` / `rep3`
+    - `u2f_ce_direct_blind_rep2`
+  - **全程 Linux 811 组**：只有 Linux 痕迹的 709 组，加上无痕迹组中判定为 Linux 的 102 组。
+  - 合计 247 + 7 + 811 = 1,065。
+- 另有 6 组先在 WIN-B 上跑了一部分，再由 WIN-A 断点续跑完成。两台都是 Windows 11 加 cjc 1.0.5，所以不存在跨系统混杂。
+- **跨系统格子分两个口径**：
+  - 只看 review 中的新运行：54 个格子里有 17 个；
+  - 按配对分析实际使用的完整矩阵（`review_stats.load_all`，并入从 stage3 / original30 复用的早期 Windows 基线）：**19 个**。
+  - 多出的 2 个是 Doubao-Seed-2.0-mini ClassEval 的 `direct` 和 `syntax`：`blind` / `raw` / `hint` / `rag` 复用自 stage3（Windows），新跑的 `agent` / `agent15` / `rag2` 在 Linux。这两个格子进入了 A 族和 R 族的跨系统配对。
+  - 两种口径都不止稿件所说的 Kimi ClassEval `direct`。
 - ClassEval 48 在 Linux 的 ClassEval 组里通过过 24 次，在 Windows 上从未通过。所以凡是操作系统不同的组对，这道题会让 Linux 一侧系统性占优。
   - 正文的事后检查已经排除 ClassEval 48、53 和 HumanEval 20、ClassEval 58 重算过：显著结果仍为 40 个，最大效应变化 1.27 个百分点。数值结论不受影响。
   - 但 Methods 第 214–218 行和 Table S26 关于"只有 Kimi 的 6 组在 Windows"的说法不对，S26 中"约 0.4 个百分点"的估计也只覆盖了 Kimi。
@@ -135,13 +148,27 @@ ClassEval 35 的第 4 个测试在空闲状态下也要运行约 7 秒，离 10 
    - MiniMax 第 2 题（文字见核查结论）；
    - 负载导致的超时假阴性：ClassEval 35 第 4 个测试空闲时也要约 7 秒，接近 10 秒上限。
 3. **交写作作者修改稿件中的事实**：
-   - Windows / Linux 划分，以及 17 个跨系统格子；
+   - Windows / Linux 划分（247 / 7 / 811），以及跨系统格子（新运行内 17/54，完整配对矩阵 19/54）；
    - 10 轮扩展是在 Windows 上跑的；
    - 早期实验的起始日期（summary 中最早是 17 日）；
    - 新矩阵的日期加注时区；
    - S26 中 ClassEval 48 的影响范围。
 4. **威胁效度**一节新增"测试运行时间受主机负载影响"一条，以本报告 §五 为依据。
 5. 腾讯云 `~/cangjie_audit` 中的复跑产物已拉回本地，该目录可以删除；删除前另行确认。
+
+## 十一、执行主机与环境（供 JSS 复现性声明使用；另行核查结论，只用代号）
+
+| 代号 | 系统 | cjc | Python | 负责的运行组 |
+|---|---|---|---|---|
+| WIN-A | Windows 11 Pro | 1.0.5（x86_64-w64-mingw32） | 3.11 | 早期 116 组、Original-30 59 组、10 轮扩展 9 组；review 116 组和 26 个第 0 轮 |
+| WIN-B | Windows 11 23H2 | 1.0.5（x86_64-w64-mingw32） | 3.11 | review 131 组：doubao21l 98 组，`ds_v41f`、`doubao_mini`、`kimik31p` 的 `rag2` 共 33 组；另有 6 组先在这里跑了一部分，再由 WIN-A 续跑完成 |
+| AWS | Amazon Linux 2023 | 1.0.5（linux-gnu） | 3.11 | review 286 组和 MiniMax 的 5 个第 0 轮；revision 18 组 |
+| Aliyun | Ubuntu 26.04 | 1.0.5 | 3.14 | review 150 组（另有约 118 组与 MatPool 的文件完全相同，靠数据分不出是哪台跑的）；revision 12 组 |
+| MatPool | Linux（已下线） | 1.0.5 | miniconda 环境，版本已无法再查 | review 约 266 组 |
+| Tencent | Ubuntu 24.04 | 1.0.5 | 3.12 | revision 3 组；本次审计的 Linux 复跑 |
+
+- 各主机的 CangjieBench 换行符统一后都与 68ed8f1 逐字节一致。
+- `CangjieDocCorpus` 的 370 个文件，整树哈希在四台可登录的主机上一致。
 
 ## 附：复跑产物
 
