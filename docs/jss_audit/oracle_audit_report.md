@@ -118,7 +118,7 @@ ClassEval 35 的第 4 个测试在空闲状态下也要运行约 7 秒，离 10 
 - **跨系统格子分两个口径**：
   - 只看 review 中的新运行：54 个格子里有 17 个；
   - 按配对分析实际使用的完整矩阵（`review_stats.load_all`，并入从 stage3 / original30 复用的早期 Windows 基线）：**19 个**。
-  - 多出的 2 个是 Doubao-Seed-2.0-mini ClassEval 的 `direct` 和 `syntax`：`blind` / `raw` / `hint` / `rag` 复用自 stage3（Windows），新跑的 `agent` / `agent15` / `rag2` 在 Linux。这两个格子进入了 A 族和 R 族的跨系统配对。
+  - 多出的 2 个是 Doubao-Seed-2.0-mini ClassEval 的 `direct` 和 `syntax`：`raw` / `hint` / `rag`（`direct` 另有 `blind`；`syntax` 在 stage3 中没有 `blind` 组）复用自 stage3（Windows），新跑的 `agent` / `agent15` / `rag2` 在 Linux。这两个格子进入了 A 族和 R 族的跨系统配对。
   - 两种口径都不止稿件所说的 Kimi ClassEval `direct`。
 - ClassEval 48 在 Linux 的 ClassEval 组里通过过 24 次，在 Windows 上从未通过。所以凡是操作系统不同的组对，这道题会让 Linux 一侧系统性占优。
   - 正文的事后检查已经排除 ClassEval 48、53 和 HumanEval 20、ClassEval 58 重算过：显著结果仍为 40 个，最大效应变化 1.27 个百分点。数值结论不受影响。

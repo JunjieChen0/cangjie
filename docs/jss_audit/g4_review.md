@@ -89,3 +89,12 @@
 6. 交付文件署名：未改动，由第一作者决定。
 
 结论：除投稿信与署名两项（均由第一作者处理）外，第一轮提出的问题都已解决。
+
+## 七、实验作者 Methods 核对（2026-11-29）
+
+实验作者按运行记录逐项核对了修订版 Methods、S26 主机表与隐私扫描：日期与时区、服务渠道、温度与超时、矩阵规模、DeepSeek 渠道与续跑、判题环境、操作系统划分、价格日期、超时与负载均一致；稿件和补充材料中没有服务器 IP、主机或账号名、本机路径。发现 2 处出入，均已对照代码与数据确认：
+
+1. **`main.tex` 第 151 行（Repair loop 的 Record 步骤）**：写成“每轮记录 API input/output tokens”。`src/repair.py` 的 `record()` 每轮只存 `round`、`failure_kind`、截断反馈、`code` 和 ClassEval 的 `status`；token 用量（及 `rag2` 的改写用量、修订补跑起的 `served_models`）只累加写入最终记录。这也是 C1 需要按前缀长度分摊中间轮成本的原因，与第 255 行一致的写法应把 token 移到 final record。
+2. **S26（`supplementary_material.md` 第 1549 行）**：Doubao-Seed-2.0-mini ClassEval `syntax` 在 stage3 中没有 `blind` 组（只有 `raw`、`hint`、`rag`）。该句源自审计报告 §八的同一笔误，审计报告已同步更正。
+
+投稿打包提醒：上传 LaTeX 源码时不要包含顶层的中文 `README.md`。
