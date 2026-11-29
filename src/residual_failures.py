@@ -35,7 +35,7 @@ STORED_CAP = 1500          # repair.py 写 history 时 feedback 只存前 1500 �
 FEEDBACK_CAP = 3000        # repair.FEEDBACK_CAP：给模型看的反馈总长上限
 BASE = os.path.join(ROOT, "results", "stage3")
 OUT = os.path.join(ROOT, "results", "stats")
-CODING = os.path.join(OUT, "hard_problem_coding.csv")   # 固定难题的人工归类（初稿 + 复核），手工维护，脚本只读
+CODING = os.path.join(OUT, "hard_problem_coding.csv")   # 固定难题的人工归类（独立归类 + 复核），手工维护，脚本只读
 ARMS = ("raw", "hint", "rag")
 
 

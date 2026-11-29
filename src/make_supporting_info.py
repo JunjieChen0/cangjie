@@ -147,8 +147,8 @@ def rounds10_section(s: dict) -> list[str]:
 def hard_problem_tables(hard: dict, coding: dict[str, dict]) -> list[str]:
     L = ["## Table S12. Fixed hard problems and their coding", "",
          "Problems that failed in every repetition of raw, hint and rag (`direct` prompt). Repair feedback names "
-         "the failing test functions only; it does not show assertions or expected values. Coding was drafted by "
-         "one author with AI assistance and independently reviewed and revised by another author. When a problem "
+         "the failing test functions only; it does not show assertions or expected values. One author independently "
+         "assigned the failure categories, and another independently reviewed and revised the assignments. When a problem "
          "is on both lists, the coding follows the DeepSeek failure; Kimi-only failures are coded from Kimi's "
          "trajectory (for problem 67, Kimi fails earlier with the compile error `undeclared type name 'Dish'`).", ""]
     for model, rows in hard.items():

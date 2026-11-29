@@ -183,7 +183,7 @@ def plot_error_repair(groups):
         es = [rates.get(c, (0, 0.0, 0.0))[2] for c, _ in ERROR_CATS]
         bars = ax.bar(xs, ys, width=w, yerr=es, capsize=2, color=FB_STYLE[fb][2], label=FB_NAME[fb])
         for b, y, e in zip(bars, ys, es):
-            ax.text(b.get_x() + b.get_width() / 2, y + e + 1.5, f"{y:.0f}", ha="center", va="bottom", fontsize=7.5)
+            ax.text(b.get_x() + b.get_width() / 2, y + e + 1.5, f"{y:.1f}", ha="center", va="bottom", fontsize=7.5)
     counts = {c: sum(1 for v in cats.values() if v == c) for c, _ in ERROR_CATS}
     ax.set_xticks(range(len(ERROR_CATS)))
     ax.set_xticklabels([f"{name}\n(n = {counts[c]})" for c, name in ERROR_CATS])
