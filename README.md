@@ -143,6 +143,12 @@ python src/review_stats.py [--pilot]                                 # 补充实
 python src/sensitivity_report.py                                     # 不稳定题 / 超时题敏感性分析汇总
 python src/robustness_checks.py                                      # 事后稳健性检查：置换 10 万次、另去掉缺陷题 CE48/53
 python src/posthoc_checks.py                                         # 零成本事后分析（docs/修订实验方案.md 第八节）
+# 投稿前修订实验（15 轮固定反馈对照、GPT-6-Luna 同渠道补跑、Kimi Linux 重跑；方案 docs/修订实验方案.md）→ results/revision/
+python src/run_matrix.py --matrix revision --dry-run
+python src/revision_stats.py                                         # 族 B（调用预算）统计与判定 → results/stats/revision_stats.{md,json}
+python src/heldout_eval.py run -j 8                                  # Original-30 留出测试重评（需 cjc；方案 docs/留出测试评测方案.md）→ results/heldout/
+python src/heldout_eval.py stats                                     # 留出测试统计 → results/stats/heldout_stats.{md,json}
+python src/channel_fingerprint.py probe ... / compare a.json b.json  # 渠道指纹检查（probe 需调用 API）→ results/fingerprint/
 python src/classifier_check.py [--export]                            # 第 0 轮错误分类器人工盲评（说明见 docs/第0轮分类器人工复核.md）
 python src/reproduce_offline.py                                      # 离线复现验收：不调用 API 重建全部统计输出并逐一比对
 .venv-retrieval/Scripts/python.exe src/retrieval_server.py          # rag2 运行期间保持开启
