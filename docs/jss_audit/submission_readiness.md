@@ -42,13 +42,13 @@
 
 | 上传项 | 文件 |
 |---|---|
-| 正文 PDF | `D:\Download\JSS_G4_Manuscript.pdf` |
-| LaTeX 源码（正文、参考文献、图） | `D:\Download\JSS_G4_Source (1).zip`（上传时去掉 `attachments/` 下的文件） |
+| 正文 PDF | `jss_submission/JSS_G4_Manuscript.pdf` |
+| LaTeX 源码（正文、参考文献、图） | `jss_submission/JSS_G4_Source (1).zip`（上传时去掉 `attachments/` 下的文件） |
 | Highlights | 上述源码包内 `attachments/Highlights.txt` |
-| 补充材料 | `D:\Download\JSS_G4_Supplementary_Material (1).zip` |
+| 补充材料 | `jss_submission/JSS_G4_Supplementary_Material (1).zip` |
 | 投稿信 | 本仓库 `docs/jss_audit/cover_letter.md` |
 
-`D:\Download` 下不带 “(1)” 的 `JSS_G4_Source.zip`、`JSS_G4_Supplementary_Material.zip` 是上一轮版本，不要上传。`attachments/Cost_Replay_Figure_Guide.md` 是作图说明，不属于投稿材料。
+`jss_submission/` 在仓库根目录，与 `spe_upload/` 一样通过 `.git/info/exclude` 排除，不进 git。`D:\Download` 下不带 “(1)” 的 `JSS_G4_Source.zip`、`JSS_G4_Supplementary_Material.zip` 是上一轮版本，不要上传。`attachments/Cost_Replay_Figure_Guide.md` 是作图说明，不属于投稿材料。
 
 ## 五、投稿系统中需第一作者填写
 
