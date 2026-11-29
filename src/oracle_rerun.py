@@ -12,6 +12,7 @@
   python src/oracle_rerun.py build                     # → results/stats/derived_v15/oracle_rerun/jobs.jsonl
   python src/oracle_rerun.py run --tag linux -j 4      # 需 cjc；断点续跑 → results_<tag>.jsonl
   python src/oracle_rerun.py compare                   # → results/stats/oracle_rerun.{json,md}
+  python src/oracle_rerun.py recheck-timeouts --tag linux   # 需 cjc、空闲主机；→ timeout_recheck_<tag>.jsonl
 """
 from __future__ import annotations
 
@@ -139,6 +140,36 @@ def cmd_run(tag: str, jobs_n: int, limit: int | None, stages: set[str] | None = 
                 print(f"[{tag}] {n}/{len(todo)}", flush=True)
 
 
+def has_timeout(rec: dict) -> bool:
+    """失败记录的最后一轮是否涉及运行超时（全测试模式下超时可能只出现在反馈文字中）。"""
+    if rec["passed"] or not rec["history"]:
+        return False
+    last = rec["history"][-1]
+    fb = last.get("feedback", "")
+    return "timeout" in last["failure_kind"] or "timed out" in fb.lower() or " timeout]" in fb
+
+
+def cmd_recheck_timeouts(tag: str) -> None:
+    """对最终涉及超时的 ClassEval 失败记录，单线程（无并发负载）重跑全部测试。"""
+    items = load_items()
+    out = os.path.join(DIR, f"timeout_recheck_{tag}.jsonl")
+    with open(out, "w", encoding="utf-8", newline="\n") as f:
+        for _, path in O.run_files():
+            cell, _, _ = O.parse_name(path)
+            if cell.split("_")[-2] != "ce":
+                continue
+            for rec in O.read_jsonl(path):
+                if not has_timeout(rec):
+                    continue
+                last = rec["history"][-1]
+                job = {"code": last["code"], "all_tests": "status" in last}
+                res = evaluate(job, items[f"ce|{rec['id']}"])
+                row = {"run": os.path.basename(path)[: -len(".jsonl")], "id": str(rec["id"]),
+                       "passed": res["passed"], "kinds": res["kinds"]}
+                f.write(json.dumps(row) + "\n")
+                print(json.dumps(row), flush=True)
+
+
 def compare(jobs: list[dict], results: dict[str, list[dict]]) -> dict:
     """results: tag → 复跑行。按 job 汇总原判定与各平台复跑判定，列出不一致。"""
     by = {tag: defaultdict(list) for tag in results}
@@ -204,11 +235,15 @@ def main() -> None:
     r.add_argument("--limit", type=int)
     r.add_argument("--stages", help="只跑原记录来自这些目录的任务，逗号分隔（如 stage3,original30,rounds10）")
     sub.add_parser("compare")
+    t = sub.add_parser("recheck-timeouts")
+    t.add_argument("--tag", required=True)
     a = ap.parse_args()
     if a.cmd == "build":
         cmd_build()
     elif a.cmd == "run":
         cmd_run(a.tag, a.j, a.limit, set(a.stages.split(",")) if a.stages else None)
+    elif a.cmd == "recheck-timeouts":
+        cmd_recheck_timeouts(a.tag)
     else:
         cmd_compare()
 

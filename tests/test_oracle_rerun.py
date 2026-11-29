@@ -54,3 +54,16 @@ def test_compare_classifies_false_positive_negative_and_nondeterminism():
     s = res["summary"]["linux"]
     assert (s["agree"], s["false_negative"], s["false_positive"], s["mixed"], s["rerun_nondeterministic"]) == (1, 1, 1, 1, 1)
     assert sorted(m["key"] for m in res["mismatches"]) == ["b", "c", "d"]
+
+
+def test_has_timeout_covers_kind_and_aggregated_feedback():
+    r = _row("1", False, "x")
+    r["history"][-1]["failure_kind"] = "timeout"
+    assert R.has_timeout(r)
+    r = _row("1", False, "x")
+    r["history"][-1]["feedback"] = "1 of 4 tests failed.\n\n[test #3 timeout]\nExecution timed out"
+    assert R.has_timeout(r)
+    assert not R.has_timeout(_row("1", False, "x"))
+    passed = _row("1", True, "x")
+    passed["history"][-1]["feedback"] = "timed out"
+    assert not R.has_timeout(passed)

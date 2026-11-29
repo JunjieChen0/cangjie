@@ -1,0 +1,38 @@
+{"run": "doubao_mini_ce_direct_hint_rep1", "id": "85", "passed": false, "kinds": ["test_failure", "timeout"]}
+{"run": "doubao_mini_ce_syntax_rag_rep3", "id": "58", "passed": false, "kinds": ["test_failure", "timeout"]}
+{"run": "doubao_mini_ce_syntax_rag_rep3", "id": "85", "passed": false, "kinds": ["test_failure", "timeout"]}
+{"run": "doubao_mini_ce_syntax_raw_rep3", "id": "58", "passed": false, "kinds": ["test_failure", "timeout"]}
+{"run": "doubao21l_ce_direct_agent15_rep1", "id": "35", "passed": false, "kinds": ["test_failure"]}
+{"run": "doubao21l_ce_direct_agent15_rep3", "id": "35", "passed": false, "kinds": ["test_failure", "timeout"]}
+{"run": "doubao21l_ce_direct_agent15_rep3", "id": "36", "passed": false, "kinds": ["timeout"]}
+{"run": "doubao21l_ce_direct_agent_rep2", "id": "54", "passed": false, "kinds": ["timeout"]}
+{"run": "doubao21l_ce_direct_agent_rep3", "id": "35", "passed": false, "kinds": ["test_failure", "timeout"]}
+{"run": "doubao21l_ce_direct_hint_rep1", "id": "35", "passed": false, "kinds": ["test_failure", "timeout"]}
+{"run": "doubao21l_ce_direct_rag2_rep1", "id": "35", "passed": false, "kinds": ["test_failure", "timeout"]}
+{"run": "doubao21l_ce_direct_rag_rep1", "id": "54", "passed": false, "kinds": ["timeout"]}
+{"run": "doubao21l_ce_direct_rag_rep3", "id": "54", "passed": false, "kinds": ["test_failure", "timeout"]}
+{"run": "doubao21l_ce_direct_raw_rep2", "id": "35", "passed": false, "kinds": ["test_failure", "timeout"]}
+{"run": "doubao21l_ce_syntax_hint_rep2", "id": "58", "passed": false, "kinds": ["timeout"]}
+{"run": "doubao21l_ce_syntax_rag_rep3", "id": "58", "passed": false, "kinds": ["timeout"]}
+{"run": "doubao_mini_ce_direct_agent15_rep1", "id": "58", "passed": false, "kinds": ["test_failure", "timeout"]}
+{"run": "doubao_mini_ce_direct_agent15_rep2", "id": "85", "passed": false, "kinds": ["test_failure", "timeout"]}
+{"run": "doubao_mini_ce_syntax_rag2_rep2", "id": "58", "passed": false, "kinds": ["test_failure", "timeout"]}
+{"run": "glm53f_ce_direct_agent_rep1", "id": "39", "passed": false, "kinds": ["test_failure"]}
+{"run": "glm53f_ce_direct_agent_rep3", "id": "39", "passed": false, "kinds": ["test_failure"]}
+{"run": "glm53f_ce_direct_hint_rep1", "id": "81", "passed": false, "kinds": ["test_failure"]}
+{"run": "gpt6l_ce_direct_blind_rep3", "id": "35", "passed": false, "kinds": ["test_failure"]}
+{"run": "gpt6l_ce_direct_rag2_rep1", "id": "35", "passed": false, "kinds": ["test_failure"]}
+{"run": "gpt6l_ce_direct_raw_rep2", "id": "35", "passed": false, "kinds": ["test_failure"]}
+{"run": "gpt6l_ce_syntax_blind_rep2", "id": "35", "passed": false, "kinds": ["test_failure"]}
+{"run": "haiku55_ce_syntax_blind_rep2", "id": "58", "passed": false, "kinds": ["test_failure", "timeout"]}
+{"run": "mm31f_ce_direct_agent15_rep1", "id": "35", "passed": true, "kinds": []}
+{"run": "mm31f_ce_direct_rag2_rep2", "id": "85", "passed": false, "kinds": ["test_failure", "timeout"]}
+{"run": "mm31f_ce_direct_raw_rep3", "id": "85", "passed": false, "kinds": ["test_failure", "timeout"]}
+{"run": "u2f_ce_direct_rag2_rep1", "id": "35", "passed": false, "kinds": ["test_failure"]}
+{"run": "u2f_ce_direct_rag2_rep2", "id": "31", "passed": true, "kinds": []}
+{"run": "u2f_ce_direct_rag2_rep2", "id": "39", "passed": false, "kinds": ["test_failure"]}
+{"run": "u2f_ce_syntax_rag2_rep2", "id": "30", "passed": false, "kinds": ["test_failure"]}
+{"run": "u2f_ce_syntax_rag2_rep2", "id": "39", "passed": false, "kinds": ["test_failure"]}
+{"run": "doubao21l_ce_direct_rag15_rep3", "id": "16", "passed": false, "kinds": ["test_failure", "timeout"]}
+{"run": "gpt6l_ce_direct_rag15_rep3", "id": "35", "passed": false, "kinds": ["test_failure"]}
+{"run": "gpt6l_ce_direct_raw15_rep3", "id": "54", "passed": false, "kinds": ["test_failure", "timeout"]}

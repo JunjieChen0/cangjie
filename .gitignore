@@ -23,3 +23,6 @@ results/review/**/*.jsonl
 *.tar.gz
 *.zip.sha256
 results/snapshot_*/
+
+# oracle_rerun 任务清单：含全部代码，可由 `python src/oracle_rerun.py build` 确定性重建
+results/stats/derived_v15/oracle_rerun/jobs.jsonl

@@ -1,0 +1,128 @@
+{
+ "jobs": {
+  "by_ds": {
+   "ce": 2731,
+   "he": 425,
+   "or": 2552
+  },
+  "by_set": {
+   "original30": 2452,
+   "revision": 1047,
+   "stratified": 1000,
+   "suspicious": 1503
+  },
+  "total": 5708
+ },
+ "mismatches": [
+  {
+   "ds": "ce",
+   "id": "35",
+   "key": "ce|35|1|02d9e318f3c802a95466ffe82c2935798ab8d24851429632b61c95014872e0ac",
+   "kind": "false_positive",
+   "orig": [
+    true
+   ],
+   "rerun": [
+    false
+   ],
+   "runs": [
+    "revision/gpt6l_ce_direct_agent15_rep3"
+   ],
+   "sets": [
+    "revision"
+   ],
+   "tag": "linux"
+  },
+  {
+   "ds": "ce",
+   "id": "35",
+   "key": "ce|35|1|4a9e93ad6ddd1cef7f148d54ee822d5de42c611deae03d179eac433e9acb8bbe",
+   "kind": "false_positive",
+   "orig": [
+    true
+   ],
+   "rerun": [
+    false
+   ],
+   "runs": [
+    "revision/gpt6l_ce_direct_rag_rep2"
+   ],
+   "sets": [
+    "revision"
+   ],
+   "tag": "linux"
+  },
+  {
+   "ds": "ce",
+   "id": "35",
+   "key": "ce|35|1|79c3bda20e86462612ae57c5cd799e4a93265033c22379c73e7b8e2efbead4b4",
+   "kind": "false_positive",
+   "orig": [
+    true
+   ],
+   "rerun": [
+    false
+   ],
+   "runs": [
+    "revision/gpt6l_ce_direct_agent15_rep1"
+   ],
+   "sets": [
+    "revision"
+   ],
+   "tag": "linux"
+  },
+  {
+   "ds": "ce",
+   "id": "35",
+   "key": "ce|35|1|fea1eec65670c1cce9b326766eec2bbb37e882909af929bd9b97a2e0541d1d0b",
+   "kind": "false_positive",
+   "orig": [
+    true
+   ],
+   "rerun": [
+    false
+   ],
+   "runs": [
+    "revision/gpt6l_ce_direct_agent15_rep2"
+   ],
+   "sets": [
+    "revision"
+   ],
+   "tag": "linux"
+  },
+  {
+   "ds": "he",
+   "id": "20",
+   "key": "he|20|0|720ba5e23964430b2c7decfdc21340e37dd33304baa4882df5e08a1e9a4db73e",
+   "kind": "false_negative",
+   "orig": [
+    false
+   ],
+   "rerun": [
+    true,
+    true,
+    true
+   ],
+   "runs": [
+    "review/doubao21l_he_direct_agent_rep1",
+    "review/doubao21l_he_direct_agent_rep2"
+   ],
+   "sets": [
+    "stratified"
+   ],
+   "tag": "linux"
+  }
+ ],
+ "summary": {
+  "linux": {
+   "agree": 5703,
+   "false_negative": 1,
+   "false_positive": 4,
+   "jobs": 5708
+  },
+  "windows": {
+   "agree": 891,
+   "jobs": 891
+  }
+ }
+}
