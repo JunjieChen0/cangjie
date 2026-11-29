@@ -52,3 +52,17 @@ def test_dollar_amounts_checked_against_token_cost():
                              "usd_prices": {"m": {"input": 0.1, "output": 0.4}}}])
     assert C.check_text("正式实验 $139.30，全量 US$1,234.56，单价 $0.10 / $0.40", known) == []
     assert C.check_text("按汇率折算 $125.77", known) == [(1, "$125.77")]
+
+
+def test_cost_replay_curves_known_only_at_b_star():
+    replay = {"cell": {"pairs": {"agent15-raw15": {"usd": {
+        "b_star_index": 1, "diff": [2.0, 11.9, 20.0], "ci_lo": [0.0, 5.56, 9.0], "ci_hi": [3.0, 18.65, 30.0],
+        "p_a": [1.0, 2.0, 3.0], "points": [0.1, 0.2, 0.3]}}}}}
+    known = C.known_values([replay])
+    assert C.check_text("+11.90 [+5.56, +18.65]", known) == []
+    assert C.check_text("+20.00", known) == [(1, "+20.00")]          # 非 B* 处的值不算已知
+
+
+def test_list_valued_ci_fields_without_b_star_do_not_crash():
+    known = C.known_values([{"rows": [{"diff": [1.0, 2.0], "ci_lo": [0.5], "ci_hi": None, "p_holm": "n/a"}]}])
+    assert C.check_text("+1.00", known) == [(1, "+1.00")]
