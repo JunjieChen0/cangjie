@@ -57,6 +57,7 @@ docs/
   第3阶段实验清单.md     第 3 阶段实验的运行步骤（给运行实验的作者）
   研究计划.md           研究问题、实验设计
   项目计划书.md
+  jss_audit/           JSS 版审计：基线清单、新颖性核查、成本分析协议、判题审计、主张–证据矩阵、稿件核查与复现验收
 ```
 
 ## 快速开始
@@ -151,6 +152,11 @@ python src/heldout_eval.py stats                                     # 留出测
 python src/channel_fingerprint.py probe ... / compare a.json b.json  # 渠道指纹检查（probe 需调用 API）→ results/fingerprint/
 python src/classifier_check.py [--export]                            # 第 0 轮错误分类器人工盲评（说明见 docs/第0轮分类器人工复核.md）
 python src/reproduce_offline.py                                      # 离线复现验收：不调用 API 重建全部统计输出并逐一比对
+# JSS 版审计与事后成本分析（说明见 docs/jss_audit/；都不调用 API）
+python src/oracle_audit.py                                           # 判题与数据审计 → results/stats/oracle_audit.{md,json}
+python src/oracle_rerun.py build / run --tag linux / compare / recheck-timeouts --tag linux   # cjc 复跑（需 cjc）；任务清单 jobs.jsonl 不进 git，可用 build 重新生成
+python src/cost_replay_analysis.py analyze                           # C2 等成本回放（网格已冻结于 results/stats/derived_v15/cost_grid.json）→ results/stats/cost_replay_stats.{md,json}
+python src/marginal_gain_analysis.py                                 # C1 逐轮边际收益与效率 → results/stats/marginal_gain_stats.{md,json}
 .venv-retrieval/Scripts/python.exe src/retrieval_server.py          # rag2 运行期间保持开启
 # 典型修复案例素材（按固定规则自动挑选）→ results/case_examples.md
 python src/case_examples.py
