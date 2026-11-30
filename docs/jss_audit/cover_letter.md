@@ -8,6 +8,8 @@ Raw compiler and test diagnostics improved cumulative pass rates over simple fai
 
 The study addresses a practical choice in building repair tools: whether to spend the next call on another code revision or let the model search for documentation. A post hoc replay shows that policies can compare differently at a common token or dollar budget than at a common call ceiling. We report the replay separately as an exploratory analysis and document the service-route and operating-system differences that affect how the results should be interpreted.
 
+In Elsevier’s single-column layout, the manuscript runs to 42 pages, including declarations and references, and the Conclusion ends on page 38. We report the five- and fifteen-call comparisons alongside the sensitivity and cost analyses so that readers can see which findings hold across analyses and where the choice of budget measure affects the comparison. Additional tables are provided in the Supplementary Material.
+
 The version-specific DOI for the replication package is https://doi.org/10.5281/zenodo.24668255. The package includes source code, task-level run records, analysis scripts, held-out tests, and the execution audit. The reported statistical analyses can be reproduced offline from the archived records without new model API calls.
 
 This manuscript is original and has not been published previously, including as a preprint. It is not under consideration elsewhere. All authors have read and approved the manuscript and agree to its submission to the Journal of Systems and Software. The authors declare no conflicts of interest.
