@@ -14,20 +14,22 @@
 | G4 | elsarticle 改稿 | ✅ 终稿核查通过 | `g4_review.md` 第 8 节 |
 | G5 | 数字核对扩展、复现验收、v1.5 打包 | ✅ | `check_numbers.py`、`reproduction_acceptance_report.md` |
 | G5 | Zenodo v1.5 发布 | ✅ | 2026-11-29 经第一作者授权发布，DOI 10.5281/zenodo.24651866；概念 DOI 10.5281/zenodo.24358504 已指向 v1.5 |
-| G5 | DOI 回填 | ✅ | 正文 Data availability、补充材料 README、投稿信均为 v1.5 DOI |
+| G5 | 置换分辨率与留出测试的事后敏感性分析 | ✅ | `resolution_and_heldout_sensitivity.md`；`src/{pooled_resolution,heldout_sensitivity}.py`；截尾比例与共享 R0 补入数据报告（提交 `0a2d4ec`） |
+| G5 | Zenodo v1.6 | 🔒 | 草稿 24668255 已预留 DOI 10.5281/zenodo.24668255，未上传、未发布；发布前需第一作者授权 |
+| G5 | DOI 回填 | ✅ | 正文 Data availability、补充材料 README、投稿信均为 v1.6 预留 DOI，已无 GitHub 链接与 v1.5 字样 |
 
 ## 二、投稿材料
 
 | 材料 | 状态 | 说明 |
 |---|---|---|
-| 正文源码与 PDF（`main.tex`、`references.bib`、7 幅图） | ✅ | 写作作者在完整 TeX 环境编译交付：78 页，未定义引用 0、Overfull 0，无页脚残留 |
-| 补充材料（`supplementary_material.md`、25 个数据文件、Supplementary Figure S1） | ✅ | 数据文件与仓库冻结输出内容一致 |
+| 正文源码与 PDF（`main.tex`、`references.bib`、7 幅图） | ✅ | 写作作者在完整 TeX 环境编译交付：80 页，PDF 中无未定义引用 |
+| 补充材料（`supplementary_material.md`、29 个数据文件、Supplementary Figure S1） | ✅ | 数据文件与仓库提交 `0a2d4ec` 的输出内容一致（换行符除外） |
 | Highlights（5 条） | ✅ | 每条 71–80 字符，不超过 85 |
-| 投稿信 | ✅ | 定稿为本目录 `cover_letter.md`（提交 `5c56971`） |
+| 投稿信 | ✅ | 定稿为本目录 `cover_letter.md`（v1.6 预留 DOI） |
 | Methods 实验事实复核 | ✅ | 实验作者核对完成，两处差异已改（提交 `3982a5a`） |
 | 资助、利益冲突、CRediT、数据可用性声明 | ✅ | 均在正文末尾 |
 
-## 三、复现包 v1.5
+## 三、复现包 v1.5（已发布；v1.6 待发布）
 
 | 项目 | 状态 | 说明 |
 |---|---|---|
@@ -48,7 +50,7 @@
 | 补充材料 | `jss_submission/JSS_G4_Supplementary_Material.zip` |
 | 投稿信 | 本仓库 `docs/jss_audit/cover_letter.md` |
 
-`jss_submission/` 在仓库根目录，与 `spe_upload/` 一样通过 `.git/info/exclude` 排除，不进 git。现为写作作者 2026-11-29 07:50 交回的最终版：补全文末声明、补引 Table 5 与 Table 7、Table S28 补一句与正文对齐，源码包去掉了 `attachments/`；其余文件与上一版逐字节相同。
+`jss_submission/` 在仓库根目录，与 `spe_upload/` 一样通过 `.git/info/exclude` 排除，不进 git。现为写作作者 2026-11-29 18:40 交回的版本：含两项事后敏感性分析、截尾比例与共享 R0 的同步，复现包链接均为 v1.6 预留 DOI。v1.6 发布、DOI 可解析后即可投稿。
 
 ## 五、投稿系统中需第一作者填写
 
