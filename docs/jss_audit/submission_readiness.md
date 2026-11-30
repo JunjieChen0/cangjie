@@ -1,6 +1,8 @@
 # JSS 投稿就绪清单（G5）
 
-更新日期：2026-11-29。✅ 已完成；⏳ 待他人处理；🔒 需第一作者决定或授权。
+更新日期：2026-11-30。**已于 2026-11-30 通过 Editorial Manager 投稿，稿件号 JSSOFTWARE-S-26-04444。**
+
+✅ 已完成；⏳ 待他人处理；🔒 需第一作者决定或授权。
 
 ## 一、G0–G5 各阶段
 
@@ -17,6 +19,7 @@
 | G5 | 置换分辨率与留出测试的事后敏感性分析 | ✅ | `resolution_and_heldout_sensitivity.md`；`src/{pooled_resolution,heldout_sensitivity}.py`；截尾比例与共享 R0 补入数据报告（提交 `0a2d4ec`） |
 | G5 | Zenodo v1.6 | ✅ | 记录 24668255 已发布，DOI 10.5281/zenodo.24668255 可解析 |
 | G5 | DOI 回填 | ✅ | 正文 Data availability、补充材料 README、投稿信均为 v1.6 DOI，已无 GitHub 链接与 v1.5 字样 |
+| G5 | 投稿 | ✅ | 2026-11-30 提交，稿件号 JSSOFTWARE-S-26-04444；提交前核对系统生成的 116 页 PDF，正文 80 页与定稿逐页一致 |
 
 ## 二、投稿材料
 
@@ -40,19 +43,19 @@
 | 与提交对应 | ✅ | 包内容对应提交 `9a1f623` 的工作区 |
 | Zenodo v1.6 | ✅ | 记录 24668255，2026-11-29 发布；上传 MD5 一致，发布后匿名下载 SHA-256 一致，doi.org 与概念 DOI 均解析到 v1.6；已发布的 v1.5（10.5281/zenodo.24651866）不变 |
 
-## 四、投稿材料位置
+## 四、已上传的文件
 
-| 上传项 | 文件 |
+| 系统中的类型 | 文件 |
 |---|---|
-| 正文 PDF | `jss_submission/JSS_G4_Manuscript.pdf` |
-| LaTeX 源码（正文、参考文献、图） | `jss_submission/JSS_G4_Source.zip`（只含 `main.tex`、`references.bib`、7 幅图） |
-| Highlights | `jss_submission/Highlights.txt`（取自上一版源码包，内容未变） |
-| 补充材料 | `jss_submission/JSS_G4_Supplementary_Material.zip` |
-| 投稿信 | 本仓库 `docs/jss_audit/cover_letter.md` |
+| Cover Letter | `jss_submission/Cover_Letter.docx`（内容与 `cover_letter.md` 一致） |
+| Highlights (for review) | `jss_submission/Highlights.docx`（内容与 `Highlights.txt` 一致） |
+| Manuscript | `jss_submission/JSS_G4_Manuscript.pdf` |
+| Supplementary material for on-line publication only | `JSS_G4_Supplementary_Material.zip` 解压后的 32 个文件逐个上传 |
+| Declaration of Interest Statement | `jss_submission/declarationStatement.docx`（无利益冲突） |
 
-`jss_submission/` 在仓库根目录，与 `spe_upload/` 一样通过 `.git/info/exclude` 排除，不进 git。现为写作作者 2026-11-29 18:40 交回的版本：含两项事后敏感性分析、截尾比例与共享 R0 的同步，复现包链接均为 v1.6 DOI。v1.6 已发布、DOI 可解析，可以投稿。
+LaTeX 源码包 `jss_submission/JSS_G4_Source.zip` 首次投稿未上传。`jss_submission/` 在仓库根目录，与 `spe_upload/` 一样通过 `.git/info/exclude` 排除，不进 git；其中文件即投稿时提交的版本，保持不动。
 
-## 五、投稿系统中需第一作者填写
+## 五、投稿后
 
-1. 两位合作者的姓名、单位、邮箱，文章类型选 Research article。
-2. 系统如要求单独填写利益冲突声明表或其他表单，按页面要求填写。
+1. 系统中文章类型为 Research Paper，作者顺序为 Junjie Chen、Yuyao Jiang、Youyu Xiao。
+2. 进入修改或接收阶段时，按期刊要求上传 LaTeX 源码包（正文、参考文献、图）。
