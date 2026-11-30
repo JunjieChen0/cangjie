@@ -23,7 +23,7 @@
 | 正文源码与 PDF（`main.tex`、`references.bib`、7 幅图） | ✅ | 写作作者在完整 TeX 环境编译交付：78 页，未定义引用 0、Overfull 0，无页脚残留 |
 | 补充材料（`supplementary_material.md`、25 个数据文件、Supplementary Figure S1） | ✅ | 数据文件与仓库冻结输出内容一致 |
 | Highlights（5 条） | ✅ | 每条 71–80 字符，不超过 85 |
-| 投稿信 | ✅ | 定稿为本目录 `cover_letter.md`（提交 `5c56971`）；源码包内的 `attachments/Cover_Letter.md` 是旧稿，不要上传 |
+| 投稿信 | ✅ | 定稿为本目录 `cover_letter.md`（提交 `5c56971`） |
 | Methods 实验事实复核 | ✅ | 实验作者核对完成，两处差异已改（提交 `3982a5a`） |
 | 资助、利益冲突、CRediT、数据可用性声明 | ✅ | 均在正文末尾 |
 
@@ -43,12 +43,12 @@
 | 上传项 | 文件 |
 |---|---|
 | 正文 PDF | `jss_submission/JSS_G4_Manuscript.pdf` |
-| LaTeX 源码（正文、参考文献、图） | `jss_submission/JSS_G4_Source.zip`（上传时去掉 `attachments/` 下的文件） |
-| Highlights | 上述源码包内 `attachments/Highlights.txt` |
+| LaTeX 源码（正文、参考文献、图） | `jss_submission/JSS_G4_Source.zip`（只含 `main.tex`、`references.bib`、7 幅图） |
+| Highlights | `jss_submission/Highlights.txt`（取自上一版源码包，内容未变） |
 | 补充材料 | `jss_submission/JSS_G4_Supplementary_Material.zip` |
 | 投稿信 | 本仓库 `docs/jss_audit/cover_letter.md` |
 
-`jss_submission/` 在仓库根目录，与 `spe_upload/` 一样通过 `.git/info/exclude` 排除，不进 git。两个压缩包移入时去掉了文件名中的 “(1)”。`attachments/Cost_Replay_Figure_Guide.md` 是作图说明，不属于投稿材料。
+`jss_submission/` 在仓库根目录，与 `spe_upload/` 一样通过 `.git/info/exclude` 排除，不进 git。现为写作作者 2026-11-29 07:50 交回的最终版：补全文末声明、补引 Table 5 与 Table 7、Table S28 补一句与正文对齐，源码包去掉了 `attachments/`；其余文件与上一版逐字节相同。
 
 ## 五、投稿系统中需第一作者填写
 
