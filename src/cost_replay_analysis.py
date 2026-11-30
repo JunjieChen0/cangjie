@@ -274,12 +274,20 @@ def run_analysis(results: str = O.RESULTS) -> dict:
     return {u: analyze_unit(u, units[u], grid[u], results) for u in sorted(grid)}
 
 
+def _censored_cell(c: dict, i: int) -> str:
+    """缺失成本按 0 代入的截尾占比；按同组最大成本代入时不同则写成「0 代入 / 最大值代入」。"""
+    z, m = c["zero"][i], c["max"][i]
+    return f"{z:.2f}" if z == m else f"{z:.2f} / {m:.2f}"
+
+
 def _bstar_row(unit: str, key: str, dim: str, r: dict) -> str:
     i = r["b_star_index"]
     if i is None:
         return ""
+    a, b = key.split("-")
     return (f"| {unit} | {key} | {dim} | {r['points'][i]} | {r['p_a'][i]:.2f} | {r['p_b'][i]:.2f} | "
-            f"{r['diff'][i]:+.2f} [{r['ci_lo'][i]:+.2f}, {r['ci_hi'][i]:+.2f}] |")
+            f"{r['diff'][i]:+.2f} [{r['ci_lo'][i]:+.2f}, {r['ci_hi'][i]:+.2f}] | "
+            f"{_censored_cell(r['censored'][a], i)} | {_censored_cell(r['censored'][b], i)} |")
 
 
 def write_markdown(res: dict, path: str = OUT_MD) -> None:
@@ -287,7 +295,10 @@ def write_markdown(res: dict, path: str = OUT_MD) -> None:
          "按 `docs/jss_audit/cost_analysis_protocol.md`（已冻结，提交 bc74c9e）。区间为按题 Bootstrap 95% 百分位区间，"
          "未做多重校正；不作显著性判定。", "",
          "## 预设读数点 B*（各单元成本中位数）", "",
-         "| 单元 | 比较 | 维度 | B* | P_a | P_b | 差值 [95% CI] |", "|---|---|---|---|---|---|---|"]
+         "截尾 a / 截尾 b：该组题次中用满调用上限、最终失败且累计成本 < B* 的占比（%，分母为该组全部题次 × 重复）。"
+         "缺失成本按 0 代入；按同组最大成本代入结果不同时写成「0 代入 / 最大值代入」。", "",
+         "| 单元 | 比较 | 维度 | B* | P_a | P_b | 差值 [95% CI] | 截尾 a | 截尾 b |",
+         "|---|---|---|---|---|---|---|---|---|"]
     for unit in sorted(res):
         for key, pr in res[unit]["pairs"].items():
             for dim in ("tokens", "usd"):

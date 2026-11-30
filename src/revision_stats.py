@@ -268,13 +268,15 @@ def run() -> dict:
     main = [{**r, "p_holm_merged": ph} for r, ph in zip(main, merged["b_p_holm"])]
     mism = {k: mismatch_ids(rows_of(k, bases, g), SAME_MODEL_IDS[k[0]]) for k in g}
     r0 = R.load_all_r0(review, olds)
-    amr_rows = [{**s, "source": "AMR"} for s in summarize(g_amr, r0) if s["model"] == GPT and s["feedback"] in OLD_ARMS]
+    rates = R.load_shared_r0_rates(review, olds)
+    amr_rows = [{**s, "source": "AMR"} for s in R.with_shared_r0(summarize(g_amr, r0), rates)
+                if s["model"] == GPT and s["feedback"] in OLD_ARMS]
     return {
         "gpt_redo_check": gpt_redo_check(rev),
         "kimi_check": kimi_check(rev),
         "summary": [{**s, "source": "MyUSAPI" if s["model"] == GPT else "",
                      "cjc_timeouts": sum(d["cjc_timeouts"] for d in g[(s["model"], s["ds"], s["prompt"], s["feedback"])].values())}
-                    for s in summarize(g, r0)] + amr_rows,
+                    for s in R.with_shared_r0(summarize(g, r0), rates)] + amr_rows,
         "family_b": main,
         "merged": {"n_gar": merged["n_gar"], "sig_gar": merged["sig_gar"]},
         "gpt_amr": [r for r in b_compare(g_amr) if r["model"] == GPT],

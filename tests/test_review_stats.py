@@ -111,3 +111,13 @@ def test_markdown_lists_each_family():
            "sensitivity_excl_flaky": [], "agent_behavior": []}
     md = R.write_markdown(res, pilot=False)
     assert "族 G" in md and "族 A" in md and "族 R" in md and "u2f_he_direct_rag2（0/3）" in md
+
+
+def test_with_shared_r0_uses_shared_rate_and_keeps_split_groups():
+    summary = [{"model": "m", "ds": "ce", "prompt": "direct", "feedback": "raw", "r0": 23.81},
+               {"model": "glm53f", "ds": "ce", "prompt": "syntax", "feedback": "agent15", "r0": 38.1},
+               {"model": "x", "ds": "he", "prompt": "direct", "feedback": "raw", "r0": 50.0}]
+    rates = {("m", "ce", "direct"): 25.0, ("glm53f", "ce", "syntax"): 33.33}
+    out = R.with_shared_r0(summary, rates)
+    assert [(s["r0"], s["r0_rep1"]) for s in out] == [(25.0, 23.81), (38.1, 38.1), (50.0, 50.0)]
+    assert summary[0]["r0"] == 23.81

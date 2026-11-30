@@ -15,8 +15,10 @@
 from __future__ import annotations
 
 import argparse
+import glob
 import json
 import os
+import re
 import statistics as st
 import sys
 from collections import Counter
@@ -64,6 +66,34 @@ def load_all_r0(review: str, olds: list[str]) -> dict[tuple, tuple[int, int]]:
     r0 = {k: v for base in olds for k, v in load_r0_tokens(base).items() if k[0] in REUSE_R0}
     r0.update(load_r0_tokens(review))
     return r0
+
+
+def _r0_rates(base: str) -> dict[tuple, float]:
+    out = {}
+    for p in glob.glob(os.path.join(base, "r0", "*_r0.summary.json")):
+        m = re.match(r"^(.+?)_(he|ce|or)_(direct|syntax)_r0\.summary\.json$", os.path.basename(p))
+        if m:
+            with open(p, encoding="utf-8") as f:
+                out[m.groups()] = json.load(f)["pass@1_by_round"][0]
+    return out
+
+
+def load_shared_r0_rates(review: str, olds: list[str]) -> dict[tuple, float]:
+    """{(模型, 数据集, 起点): 共享第 0 轮文件记录的通过率（%）}；取数顺序同 load_all_r0。"""
+    rates = {k: v for base in olds for k, v in _r0_rates(base).items() if k[0] in REUSE_R0}
+    rates.update(_r0_rates(review))
+    return rates
+
+
+def with_shared_r0(summary: list[dict], rates: dict[tuple, float]) -> list[dict]:
+    """R0 列改用共享第 0 轮文件的通过率（与正文 Table 6 同源）；summarize 给出的第 1 次重复重评值保留为 r0_rep1。
+    R0_SPLIT 中的组不共享该格第 0 轮，保留重评值。"""
+    out = []
+    for s in summary:
+        cell = (s["model"], s["ds"], s["prompt"])
+        shared = cell in rates and (*cell, s["feedback"]) not in R0_SPLIT
+        out.append({**s, "r0": rates[cell] if shared else s["r0"], "r0_rep1": s["r0"]})
+    return out
 
 
 def family_groups(groups: dict[tuple, dict], fam: str) -> dict[tuple, dict]:
@@ -172,6 +202,8 @@ def write_markdown(res: dict, pilot: bool) -> str:
     L += ["第 0 轮与同格其他组不同、不参与配对比较的配置（只列入下表）：" + "、".join("_".join(k) for k in sorted(R0_SPLIT))
           + "（见 docs/补充实验统计方案.md 第九节）。", ""]
     L += ["## 各配置通过率与成本", "",
+          "R0 为共享第 0 轮文件记录的通过率（R0_SPLIT 中的组为其第 1 次重复的重评值）；"
+          "各次重复重新评测第 0 轮代码时个别题的判定可能不同，重评值见 json 的 r0_rep1。", "",
           "| 模型 | 数据集 | 起点 | 反馈 | 重复 | 超时题次 | R0 | R5 均值 ± sd | 美元/解（含 R0） |",
           "|---|---|---|---|---|---|---|---|---|"]
     for r in res["summary"]:
@@ -207,7 +239,7 @@ def main():
     review, olds = bases(args.pilot)
     n_tasks = {ds: PILOT_LIMIT for ds in N_TASKS} if args.pilot else N_TASKS
     groups = load_all(review, olds, n_tasks)
-    res = {"summary": summarize(groups, load_all_r0(review, olds)),
+    res = {"summary": with_shared_r0(summarize(groups, load_all_r0(review, olds)), load_shared_r0_rates(review, olds)),
            "comparisons": run_families(groups),
            "sensitivity_excl_flaky": run_families(groups, exclude=FLAKY, drop_timeouts=True),
            "interaction": interaction(groups),

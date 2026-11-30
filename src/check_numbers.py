@@ -31,7 +31,9 @@ def known_values(stats: list[dict]) -> dict[str, set]:
     for s in stats:
         for r in s.get("summary", []):
             mean_sd.add((round(r["r5_mean"], 2), round(r["r5_sd"], 2)))
-            signed.add(round(round(r["r5_mean"], 2) - round(r["r0"], 2), 2))   # 相对第 0 轮的提升
+            for k in ("r0", "r0_rep1"):                                         # 相对第 0 轮的提升（共享值与重评值）
+                if k in r:
+                    signed.add(round(round(r["r5_mean"], 2) - round(r[k], 2), 2))
         for r in s.get("feedback", []):                                        # rounds10_stats.json
             for m, sd in (("r5_mean", "r5_sd"), ("r10_mean", "r10_sd")):
                 mean_sd.add((round(r[m], 2), round(r[sd], 2)))
