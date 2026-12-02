@@ -1,0 +1,67 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{textcomp}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{pifont}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{lscape}
+% adjustbox needs collectbox, which is not installed; the moved tables fit the text width without scaling.
+\newenvironment{adjustbox}[1]{}{}
+\usepackage{xcolor}
+\usepackage{microtype}
+\usepackage{placeins}
+\usepackage{newunicodechar}
+\usepackage[margin=2.2cm]{geometry}
+\usepackage[labelsep=period,font=small]{caption}
+\usepackage[hidelinks]{hyperref}
+
+\newunicodechar{→}{\ensuremath{\rightarrow}}
+\newunicodechar{±}{\ensuremath{\pm}}
+\newunicodechar{✓}{\ding{51}}
+\newunicodechar{✗}{\ding{55}}
+\newunicodechar{—}{---}
+\newunicodechar{–}{--}
+\newunicodechar{≥}{\ensuremath{\geq}}
+\newunicodechar{−}{\ensuremath{-}}
+\newunicodechar{’}{'}
+\newunicodechar{κ}{\ensuremath{\kappa}}
+\newunicodechar{†}{\ensuremath{\dagger}}
+\newunicodechar{Δ}{\ensuremath{\Delta}}
+\newunicodechar{ρ}{\ensuremath{\rho}}
+\newunicodechar{…}{\ldots}
+\newunicodechar{⁻}{\ensuremath{^{-}}}
+\newunicodechar{⁷}{\ensuremath{^{7}}}
+
+% Show landscape pages upright in PDF viewers (what pdflscape does; pdflscape is not installed).
+\newif\ifrotpage
+\AddToHook{shipout/before}{\ifrotpage\pdfpageattr{/Rotate 90}\else\pdfpageattr{}\fi}
+\newcommand{\landscapebegin}{\begin{landscape}\global\rotpagetrue}
+\newcommand{\landscapeend}{\clearpage\global\rotpagefalse\end{landscape}}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.6em}
+\setlength{\LTpre}{0.4em}
+\setlength{\LTpost}{0.6em}
+\renewcommand{\arraystretch}{1.1}
+
+\begin{document}
+
+\begin{center}
+{\Large\bfseries Online Resource 1}\par\vspace{0.6em}
+{\large How Much Compiler Feedback Is Enough? A Controlled Study of Syntax References, Error Feedback, and Retrieval for Cangjie, a Low-Resource Programming Language}\par\vspace{0.6em}
+Junjie Chen, Yuyao Jiang, Youyu Xiao\par
+\textit{Empirical Software Engineering}\par
+\end{center}
+
+%%INTRO%%
+
+\tableofcontents
+
+%%BODY%%
+
+\end{document}
