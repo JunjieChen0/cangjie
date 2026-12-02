@@ -26,3 +26,7 @@ results/snapshot_*/
 
 # oracle_rerun 任务清单：含全部代码，可由 `python src/oracle_rerun.py build` 确定性重建
 results/stats/derived_v15/oracle_rerun/jobs.jsonl
+
+# EMSE 投稿文件不进 git，只保留 Online Resource 1 源码
+emse_submission/*
+!emse_submission/online_resource_1_source/
